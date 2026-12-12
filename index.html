@@ -32,6 +32,7 @@
   .core::before { width: 112%; height: 190%; translate: -50% -50%; border: 1px dashed rgba(255,215,150,.38); animation: spin 70s linear infinite; }
   .core::after { width: 136%; height: 95%; translate: -50% -50%; transform: rotate(-12deg); border: 1px solid rgba(255,215,150,.20); animation: spin 110s linear infinite reverse; }
   .core span { display: block; padding-left: .38em; font: 400 clamp(1.2rem, 3.2vw, 2.4rem) var(--serif); color: transparent; -webkit-text-fill-color: transparent; background: linear-gradient(100deg, #ffe7a6, #ffb7d5, #b9a2ff, #9be8ff, #ffe7a6); background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; animation: sheen 16s linear infinite; filter: drop-shadow(0 0 12px rgba(255,205,130,.55)) drop-shadow(0 0 38px rgba(180,110,255,.55)); }
+  .core small { display: block; max-width: 24rem; margin: 1.1rem auto 0; font: italic 300 clamp(.82rem, 1.5vw, 1.05rem)/1.5 var(--serif); letter-spacing: .14em; color: rgba(215,232,255,.78); text-shadow: 0 0 18px rgba(3,4,11,.9); }
   @keyframes sheen { to { background-position: -300% 0; } }
   @media (prefers-reduced-motion: reduce) { .core span, .core::before, .core::after { animation: none; } }
   @keyframes rise { from { opacity: 0; scale: .85; letter-spacing: .9em; } to { opacity: 1; scale: 1; } }
@@ -67,52 +68,43 @@
 <canvas id="fx"></canvas>
 <div class="vig"></div>
 <div class="stage">
-  <ul class="cloud" aria-label="Artists, riders, teams, institutions and companies I have worked alongside">
-    <li class="s2">Elisia Poelman</li>
-    <li class="s2">Studio Otra Vez</li>
-    <li class="s2">Jonathan F. Kugel</li>
-    <li class="s2">KMSKA</li>
-    <li class="s2">Frock Gallery</li>
-    <li class="s2">Hizkia</li>
-    <li class="s2">Artists</li>
-    <li class="s2">Marie’s Beeldentuin</li>
-    <li class="s2">Galerie Fontana</li>
-    <li class="s2">KBWB</li>
-    <li class="s2">TEFL</li>
-    <li class="s2">UR Zone</li>
-    <li class="s2">Siemens</li>
-    <li class="s2">Euroclear</li>
-    <li class="s2">Founders</li>
-    <li class="s2">Wooncoop</li>
-    <li class="s2">Centrum voor Afstandsonderwijs</li>
-    <li class="s2">Centrum voor Avondonderwijs</li>
-    <li class="s2">Buckminster College</li>
-    <li class="s2">VUB Artscience</li>
-    <li class="s2">CLEA</li>
-    <li class="s2">Vooruit/Viernulvier</li>
-    <li class="s2">F5WC</li>
-    <li class="s2">Deceuninck</li>
-    <li class="s2">Trek-Segafredo</li>
-    <li class="s2">V-Formation</li>
-    <li class="s2">Etixx</li>
-    <li class="s2">Omega Pharma</li>
-    <li class="s2">Schuilenburg</li>
-    <li class="s2">Golazo</li>
-    <li class="s2">Erwin Vervecken</li>
-    <li class="s2">Fabian Cancellara</li>
-    <li class="s2">Athletes</li>
-    <li class="s2">Andre Greipel</li>
-    <li class="s2">Bernard Eisel</li>
-    <li class="s2">Lotto-Soudal</li>
-    <li class="s2">Jelle Wallays</li>
-    <li class="s2">Barry Callebaut</li>
-    <li class="s2">Wielerbond Vlaanderen</li>
-    <li class="s2">UCI</li>
-    <li class="s2">One4Seven</li>
+  <ul class="cloud" aria-label="Ideas that surround the work">
+    <li class="s2">negative space</li>
+    <li class="s2">silence</li>
+    <li class="s2">pause</li>
+    <li class="s2">wind</li>
+    <li class="s2">horizon</li>
+    <li class="s2">threshold</li>
+    <li class="s2">pressure</li>
+    <li class="s2">room</li>
+    <li class="s2">sky</li>
+    <li class="s2">canvas</li>
+    <li class="s2">complexity</li>
+    <li class="s2">systems</li>
+    <li class="s2">boundary conditions</li>
+    <li class="s2">paradox</li>
+    <li class="s2">underlying assumptions</li>
+    <li class="s2">unspoken norms</li>
+    <li class="s2">embodied</li>
+    <li class="s2">imagination</li>
+    <li class="s2">creativity</li>
+    <li class="s2">play</li>
+    <li class="s2">observing thinking</li>
+    <li class="s2">stepping out of line</li>
+    <li class="s2">individual stance</li>
+    <li class="s2">wonder</li>
+    <li class="s2">doubt</li>
+    <li class="s2">the unsolved</li>
+    <li class="s2">open-endedness</li>
+    <li class="s2">becoming</li>
+    <li class="s2">vulnerable</li>
+    <li class="s2">disciplined</li>
+    <li class="s2">ambiguity</li>
+    <li class="s2">incompleteness</li>
   </ul>
 </div>
 <div id="hero">
-<div class="core"><span>SACHA MOENS</span></div>
+<div class="core"><span>SACHA MOENS</span><small>Independent advisor to artists, athletes and founders</small></div>
 <blockquote>“I am large, I contain multitudes.”<cite>WALT WHITMAN</cite></blockquote>
 <div class="cue"></div>
 </div>
@@ -134,8 +126,7 @@
     <h2 class="rv">Independent Advisor</h2>
     <p class="strip rv">Artists · Athletes · Founders</p>
     <p class="md rv">If something here speaks to your work, I’d be glad to hear from you.</p>
-    <p class="rv"><a href="mailto:moenssacha@gmail.com">Write to me</a></p>
-    <p class="foot rv">Artists, riders, teams, institutions and companies I’ve worked alongside.</p>
+    <p class="rv"><a href="mailto:moenssacha@gmail.com">Write a few lines about where you are</a></p>
     <p class="foot rv">Advanced transdisciplinary studies at the VUB · ArtScience group at CLEA</p>
   </section>
 </main>
@@ -145,7 +136,7 @@
   var items = [].slice.call(document.querySelectorAll('.cloud li')), n = items.length;
   var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.documentElement.classList.add('sphere');
-  var mult = { s0: 1.2, s1: 1.2, s2: 1.2, s3: 1.2, s4: 1.2 }, dpr = Math.min(devicePixelRatio || 1, 2);
+  var mult = { s0: 1.15, s1: 1.15, s2: 1.15, s3: 1.15, s4: 1.15 }, dpr = Math.min(devicePixelRatio || 1, 2);
   var pts = items.map(function (e, i) {
     var y = 1 - 2 * (i + .5) / n, r = Math.sqrt(1 - y * y), p = i * Math.PI * (3 - Math.sqrt(5));
     return { x: Math.cos(p) * r, y: y, z: Math.sin(p) * r };
@@ -157,7 +148,7 @@
     W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr;
     R = Math.min(W * .42, H * .36);
     items.forEach(function (e, k) { e.style.fontSize = (R / 16 * mult[e.className.split(' ')[0]]) + 'px'; HW[k] = e.offsetWidth; HH[k] = e.offsetHeight; });
-    var fs = parseFloat(getComputedStyle(document.querySelector('.core span')).fontSize); cw = fs * 6.2 + 20; ch = fs * .9 + 14;
+    var fs = parseFloat(getComputedStyle(document.querySelector('.core span')).fontSize); var core = document.querySelector('.core'); cw = Math.max(fs * 6.2 + 20, core.offsetWidth / 2 + 10); ch = Math.max(fs * .9 + 14, core.offsetHeight / 2 + 6);
   }
   function frame(now) {
     if (t0 === null) t0 = still ? now - 1e5 : now;
