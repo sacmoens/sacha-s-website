@@ -20,7 +20,7 @@
   #fx { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; }
   .vig { position: fixed; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 50% 46%, transparent 50%, rgba(0,0,6,.78) 100%); }
   ul.cloud { list-style: none; margin: 0; padding: 4rem 1.5rem 6rem; display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem 1.6rem; }
-  .cloud li { white-space: nowrap; font-weight: 200; letter-spacing: .07em; cursor: default; text-shadow: -1px 0 rgba(255,40,140,.55), 1px 0 rgba(0,230,255,.55), 0 0 18px currentColor; }
+  .cloud li { white-space: nowrap; font-weight: 200; letter-spacing: .07em; cursor: default; text-shadow: 0 0 16px currentColor; }
   .s0 { font-size: .75rem; } .s1 { font-size: 1rem; } .s2 { font-size: 1.4rem; } .s3 { font-size: 2rem; } .s4 { font-size: 2.8rem; }
   .sphere .stage { position: fixed; inset: 0; touch-action: pan-y; }
   .sphere ul.cloud { position: absolute; inset: 0; padding: 0; display: block; }
@@ -68,45 +68,46 @@
 <div class="vig"></div>
 <div class="stage">
   <ul class="cloud" aria-label="Artists, riders, teams, institutions and companies I have worked alongside">
-    <li class="s3">Elisia Poelman</li>
-    <li class="s0">Studio Otra Vez</li>
-    <li class="s0">Art Cloud Gallery</li>
+    <li class="s2">Elisia Poelman</li>
+    <li class="s2">Studio Otra Vez</li>
     <li class="s2">Jonathan F. Kugel</li>
-    <li class="s4">KMSKA</li>
+    <li class="s2">KMSKA</li>
     <li class="s2">Frock Gallery</li>
-    <li class="s3">Hizkia</li>
+    <li class="s2">Hizkia</li>
+    <li class="s2">Artists</li>
     <li class="s2">Marie’s Beeldentuin</li>
-    <li class="s3">Galerie Fontana</li>
-    <li class="s1">KBWB</li>
-    <li class="s1">De Lijn</li>
-    <li class="s1">TEFL</li>
+    <li class="s2">Galerie Fontana</li>
+    <li class="s2">KBWB</li>
+    <li class="s2">TEFL</li>
     <li class="s2">UR Zone</li>
     <li class="s2">Siemens</li>
     <li class="s2">Euroclear</li>
+    <li class="s2">Founders</li>
     <li class="s2">Wooncoop</li>
-    <li class="s1">Centrum voor Afstandsonderwijs</li>
-    <li class="s1">Centrum voor Avondonderwijs</li>
+    <li class="s2">Centrum voor Afstandsonderwijs</li>
+    <li class="s2">Centrum voor Avondonderwijs</li>
     <li class="s2">Buckminster College</li>
-    <li class="s3">VUB Artscience</li>
-    <li class="s4">CLEA</li>
-    <li class="s3">Vooruit/Viernulvier</li>
+    <li class="s2">VUB Artscience</li>
+    <li class="s2">CLEA</li>
+    <li class="s2">Vooruit/Viernulvier</li>
     <li class="s2">F5WC</li>
-    <li class="s1">Deceuninck</li>
+    <li class="s2">Deceuninck</li>
     <li class="s2">Trek-Segafredo</li>
-    <li class="s1">V-Formation</li>
-    <li class="s1">Etixx</li>
+    <li class="s2">V-Formation</li>
+    <li class="s2">Etixx</li>
     <li class="s2">Omega Pharma</li>
-    <li class="s1">Schuilenburg</li>
+    <li class="s2">Schuilenburg</li>
     <li class="s2">Golazo</li>
-    <li class="s1">Erwin Vervecken</li>
-    <li class="s3">Fabian Cancellara</li>
-    <li class="s1">Andre Greipel</li>
-    <li class="s1">Bernard Eisel</li>
+    <li class="s2">Erwin Vervecken</li>
+    <li class="s2">Fabian Cancellara</li>
+    <li class="s2">Athletes</li>
+    <li class="s2">Andre Greipel</li>
+    <li class="s2">Bernard Eisel</li>
     <li class="s2">Lotto-Soudal</li>
-    <li class="s1">Jelle Wallays</li>
+    <li class="s2">Jelle Wallays</li>
     <li class="s2">Barry Callebaut</li>
-    <li class="s1">Wielerbond Vlaanderen</li>
-    <li class="s1">UCI</li>
+    <li class="s2">Wielerbond Vlaanderen</li>
+    <li class="s2">UCI</li>
     <li class="s2">One4Seven</li>
   </ul>
 </div>
@@ -144,7 +145,7 @@
   var items = [].slice.call(document.querySelectorAll('.cloud li')), n = items.length;
   var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.documentElement.classList.add('sphere');
-  var mult = { s0: .7, s1: .9, s2: 1.35, s3: 2, s4: 2.9 }, dpr = Math.min(devicePixelRatio || 1, 2);
+  var mult = { s0: 1.2, s1: 1.2, s2: 1.2, s3: 1.2, s4: 1.2 }, dpr = Math.min(devicePixelRatio || 1, 2);
   var pts = items.map(function (e, i) {
     var y = 1 - 2 * (i + .5) / n, r = Math.sqrt(1 - y * y), p = i * Math.PI * (3 - Math.sqrt(5));
     return { x: Math.cos(p) * r, y: y, z: Math.sin(p) * r };
@@ -174,8 +175,8 @@
       X[i] = x1; Y[i] = y2; Z[i] = z2; D[i] = d;
       SX[i] = mid + x1 * R * 1.25 * spread; SY[i] = top + y2 * R * spread;
       var dm = Math.hypot(SX[i] - mx, SY[i] - my), boost = dm < 160 ? 1 + .55 * (1 - dm / 160) * d : 1, el = items[i], bl = (1 - d) * (1 - d) * 3;
-      el.style.transform = 'translate(-50%,-50%) translate(' + (SX[i] - mid).toFixed(1) + 'px,' + (SY[i] - top).toFixed(1) + 'px) scale(' + ((.65 + .55 * d) * boost).toFixed(3) + ')';
-      var sc = (.65 + .55 * d) * boost, ox = cw + HW[i] * sc / 2 - Math.abs(SX[i] - mid), oy = ch + HH[i] * sc / 2 - Math.abs(SY[i] - top), fd = (ox > 0 && oy > 0) ? 1 - Math.min(1, Math.min(ox, oy) / 50) : 1;
+      el.style.transform = 'translate(-50%,-50%) translate(' + (SX[i] - mid).toFixed(1) + 'px,' + (SY[i] - top).toFixed(1) + 'px) scale(' + ((.5 + .8 * d) * boost).toFixed(3) + ')';
+      var sc = (.5 + .8 * d) * boost, ox = cw + HW[i] * sc / 2 - Math.abs(SX[i] - mid), oy = ch + HH[i] * sc / 2 - Math.abs(SY[i] - top), fd = (ox > 0 && oy > 0) ? 1 - Math.min(1, Math.min(ox, oy) / 50) : 1;
       el.style.opacity = ((.1 + .9 * Math.pow(d, 1.4)) * e * fd * fd).toFixed(3);
       el.style.color = 'hsl(' + (185 + (1 - d) * 120).toFixed(0) + ',92%,' + (58 + 16 * d).toFixed(0) + '%)';
       el.style.filter = bl < .2 ? 'none' : 'blur(' + bl.toFixed(1) + 'px)';
