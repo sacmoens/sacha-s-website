@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sacha Moens – I help artists and galleries sell more of the work they believe in</title>
-<meta name="description" content="I help artists and galleries sell more of the work they believe in. Transdisciplinary advice on presentation, positioning and durability for contemporary art.">
+<meta name="description" content="I help artists and galleries sell more of the work they believe in. Transdisciplinary advice on presentation, positioning and durability for artists, galleries and art fairs.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -20,7 +20,7 @@
   h2 { font-size: clamp(2rem, 5.4vw, 4.2rem); max-width: 14em; }
   p { margin: 0 0 1.1em; max-width: 34em; } p:last-child { margin-bottom: 0; }
   .dark { background: var(--ink); color: var(--paper); } .paper { background: var(--paper); color: var(--ink); }
-  .cyan { background: var(--cyan); color: var(--ink); } .lime { background: var(--lime); color: var(--ink); }
+  .cyan { background: var(--cyan); color: var(--ink); } .pink { background: var(--pink); color: var(--ink); } .lime { background: var(--lime); color: var(--ink); }
 
   .hero { min-height: 100svh; display: flex; flex-direction: column; padding: 1.6rem 0 clamp(2.5rem, 6vw, 4.5rem); }
   .hero .wrap { flex: 1; display: flex; flex-direction: column; width: 100%; }
@@ -29,6 +29,10 @@
   .top i { width: 1.5rem; height: 1.5rem; background: var(--pink); }
   .hero .mid { margin-top: auto; padding-top: 4rem; }
   .sub { margin-top: 1.6rem; color: var(--lime); font-size: clamp(1.3rem, 2.8vw, 2.1rem); font-weight: 500; letter-spacing: -.01em; }
+  .who { display: flex; flex-wrap: wrap; gap: .6rem; margin: 2rem 0 0; padding: 0; list-style: none; font-size: clamp(1rem, 2vw, 1.3rem); font-weight: 700; color: var(--ink); }
+  .who li { padding: .35rem 1.1rem; } .who li:nth-child(1) { background: var(--pink); } .who li:nth-child(2) { background: var(--lime); } .who li:nth-child(3) { background: var(--cyan); }
+  .aud { margin-top: 2rem; max-width: 34em; font-size: clamp(1rem, 1.6vw, 1.2rem); line-height: 1.45; color: rgba(249,248,244,.85); }
+  .aud p { margin: 0 0 .7rem; } .aud b { font-weight: 700; }
   .bar { width: 9rem; height: .75rem; margin-top: clamp(3rem, 8vw, 6rem); background: var(--cyan); }
 
   .stage { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 5vw, 5rem); margin: clamp(2.5rem, 6vw, 4.5rem) 0; }
@@ -38,17 +42,28 @@
   .tag { display: block; margin-top: .8rem; font-size: .9rem; }
   .gap p { font-size: clamp(1.2rem, 2.2vw, 1.7rem); line-height: 1.4; }
 
-  .statement { max-width: 15em; font-size: clamp(2.2rem, 6.4vw, 5.4rem); } .statement em { font-style: normal; color: var(--pink); }
+  .statement { max-width: 15em; font-size: clamp(2.2rem, 6.4vw, 5.4rem); } .statement em { font-style: normal; padding: 0 .12em; background: var(--ink); color: var(--lime); }
+  .negspace h2 { max-width: 11em; } .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem clamp(2rem, 6vw, 6rem); margin-top: clamp(2rem, 5vw, 3.5rem); } .cols p { margin: 0; font-size: clamp(1.15rem, 2vw, 1.5rem); line-height: 1.5; } .cols .after { grid-column: 1 / -1; max-width: 36em; } .cols .end { grid-column: 1 / -1; margin-top: 1.5rem; font-size: clamp(1.4rem, 3vw, 2.3rem); font-weight: 700; letter-spacing: -.02em; line-height: 1.15; max-width: 22em; }
   .range { display: grid; grid-template-columns: auto 1fr; gap: 1rem clamp(2rem, 6vw, 6rem); align-items: start; }
   .big { font-size: clamp(9rem, 26vw, 22rem); font-weight: 700; line-height: .8; letter-spacing: -.06em; color: var(--pink); }
   .range p { font-size: clamp(1.2rem, 2.2vw, 1.7rem); line-height: 1.4; }
 
+  .lede { margin: 1.6rem 0 clamp(2.5rem, 6vw, 4rem); max-width: 30em; font-size: clamp(1.2rem, 2.2vw, 1.7rem); line-height: 1.4; }
   .row { display: grid; grid-template-columns: 3.2rem 1fr; gap: 0 1.2rem; padding: clamp(1.4rem, 3vw, 2.2rem) 0; border-top: 1px solid rgba(249,248,244,.22); }
   .row:last-child { border-bottom: 1px solid rgba(249,248,244,.22); }
   .row i { width: 1.6rem; height: 1.6rem; margin-top: .5rem; } .row h3 { margin: 0; font-size: clamp(1.5rem, 3.4vw, 2.6rem); line-height: 1.1; letter-spacing: -.02em; } .row p { margin: .5rem 0 0; opacity: .72; }
   .list { margin-top: 2.5rem; padding: 0; list-style: none; font-size: clamp(1.2rem, 2.4vw, 1.8rem); font-weight: 700; letter-spacing: -.01em; line-height: 1.2; }
   .list li { padding: .9rem 0; border-top: 3px solid var(--ink); }
-  .quote { margin-top: 2.5rem; font-size: clamp(1.6rem, 4.2vw, 3.2rem); font-weight: 700; letter-spacing: -.025em; line-height: 1.1; color: var(--pink); }
+  .steps { margin: clamp(1.8rem, 4vw, 3rem) 0 0; max-width: none; font-size: clamp(2.3rem, 7vw, 5.6rem); font-weight: 700; letter-spacing: -.035em; line-height: 1.02; } .steps span { display: block; }
+  .eye { margin: clamp(1.6rem, 4vw, 3rem) 0 clamp(2rem, 5vw, 3.5rem); max-width: 14em; font-size: clamp(1.9rem, 5vw, 3.8rem); font-weight: 700; letter-spacing: -.03em; line-height: 1.05; }
+  .quote { margin-top: 2.5rem; font-size: clamp(1.6rem, 4.2vw, 3.2rem); font-weight: 700; letter-spacing: -.025em; line-height: 1.1; color: var(--ink); }
+  .reach { margin-top: clamp(2.2rem, 5vw, 3.5rem); }
+  .reach a { display: grid; grid-template-columns: 1.6rem 1fr; gap: 0 1.2rem; padding: clamp(1.3rem, 3vw, 2rem) 0; border-top: 1px solid rgba(249,248,244,.22); color: var(--paper); text-decoration: none; }
+  .reach a:last-child { border-bottom: 1px solid rgba(249,248,244,.22); }
+  .reach i { width: 1.6rem; height: 1.6rem; margin-top: .7rem; }
+  .reach .k { display: block; margin-bottom: .2rem; font-size: .9rem; opacity: .65; }
+  .reach .v { display: block; font-size: clamp(1.5rem, 5.4vw, 3.8rem); font-weight: 700; letter-spacing: -.025em; line-height: 1.1; overflow-wrap: anywhere; transition: color .3s; }
+  .reach a:hover .v, .reach a:focus-visible .v { color: var(--lime); }
   .mail { display: inline-block; margin-top: 2.2rem; font-size: clamp(1.4rem, 5.2vw, 3.8rem); font-weight: 700; letter-spacing: -.025em; line-height: 1.1; color: var(--lime); overflow-wrap: anywhere; text-decoration-thickness: .08em; text-underline-offset: .18em; }
   .mail:hover { color: var(--paper); }
 
@@ -61,21 +76,58 @@
 
   .rv { opacity: 0; transform: translateY(24px); transition: opacity .8s, transform .8s cubic-bezier(.2,.7,.2,1); } .rv.in { opacity: 1; transform: none; }
   @media (prefers-reduced-motion: reduce) { .rv { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
-  @media (max-width: 700px) { .stage { grid-template-columns: 1fr; } .box { width: 80%; } .box.cl { margin-left: auto; } .range { grid-template-columns: 1fr; } }
+  @media (max-width: 700px) { .cols { grid-template-columns: 1fr; } .stage { grid-template-columns: 1fr; } .box { width: 80%; } .box.cl { margin-left: auto; } .range { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
 
 <header class="hero dark">
   <div class="wrap">
-    <div class="top"><span>Sacha Moens</span><a href="mailto:moenssacha@gmail.com">Write me <i></i></a></div>
+    <div class="top"><span>Sacha Moens</span><a href="mailto:moenssacha@gmail.com">Contact me <i></i></a></div>
     <div class="mid">
       <h1>I help artists and galleries sell more of the work they believe in.</h1>
-      <p class="sub">I work in the negative space.</p>
+      <p class="sub">Working in the negative space.</p>
+      <ul class="who"><li>Artists</li><li>Galleries</li><li>Art fairs</li></ul>
+      <div class="aud rv">
+        <p><b style="color:var(--pink)">For artists</b> preparing a solo show, presentation, or body of work that needs the right atmosphere to land.</p>
+        <p><b style="color:var(--lime)">For galleries</b> shaping an exhibition or fair booth where the room’s energy and visual rhythm need to match the artfulness of the program.</p>
+        <p><b style="color:var(--cyan)">For art fairs</b> curating booths, flow, and spatial atmosphere so the whole room holds attention.</p>
+      </div>
       <div class="bar"></div>
     </div>
   </div>
 </header>
+
+<section class="lime"><div class="wrap">
+  <h2 class="rv statement">Reading the <em>unseen room</em>, where artfulness meets <em>real worth</em>.</h2>
+  <p class="rv" style="margin-top:clamp(2rem,5vw,3.5rem);font-size:clamp(1.2rem,2.2vw,1.7rem);line-height:1.4">Years spent inside shows, fairs, and studios—across styles, spaces, and eyes. That range sharpens one thing: walking into a space and sensing immediately what holds the room, what pulls energy away, and how the atmosphere around a work lets people feel its value from the first second.</p>
+</div></section>
+
+<section class="paper negspace"><div class="wrap">
+  <h2 class="rv">What is negative space?</h2>
+  <div class="cols rv">
+    <p>Negative space is the unseen field around the work—the vibe in a room, the quiet pressure in the air, the tension between things that are unsaid or out of balance.</p>
+    <p>When you walk into a room, you feel it before you even analyze it. You sense what’s off, what’s pulling at the atmosphere, and where energy is leaking instead of holding.</p>
+    <p class="after">When that space is off, even extraordinary work has to fight the air around it. When it’s right, the room settles the moment you step in, the work lands cleanly, and its worth is felt without needing to be explained.</p>
+    <p class="end">What sits between the work, the room, and the person standing there is part of the work too—that’s where the unseen shifts, and where value happens.</p>
+  </div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+  <h2 class="rv">What I do</h2>
+  <p class="lede rv">Bring me in when a show, exhibition, or booth is coming together. I read the room, sense what’s off in the unseen space around the work, and advise on how to shift the atmosphere—without stepping on how you run your practice or gallery.</p>
+  <div class="row rv"><i style="background:var(--pink)"></i><div><h3>Refine the presentation</h3><p>Pricing, curation, and visual identity, so everything signals the same level of quality.</p></div></div>
+  <div class="row rv"><i style="background:var(--lime)"></i><div><h3>Make the work legible to buyers</h3><p>Showing how a collector sees the work, so the right people recognize its value.</p></div></div>
+  <div class="row rv"><i style="background:var(--cyan)"></i><div><h3>Build durability into the practice</h3><p>Not a single good month, but a practice that holds and keeps growing.</p></div></div>
+</div></section>
+
+<section class="pink"><div class="wrap">
+  <h2 class="rv">How I work</h2>
+  <p class="eye rv">My eye is what sets me apart.</p>
+  <p class="lede rv" style="margin-top:0">I step into the space before and during a show or booth—reading the vibe, the visual tension, and the flow—so the work settles into the room and its worth is felt the second someone walks in.</p>
+  <p class="rv">For artists, galleries and art fairs that are ready to grow. Fees are tied to the results created, usually a retainer plus a share of the sales generated.</p>
+  <p class="quote rv">When you earn more, so do I.</p>
+</div></section>
 
 <section class="cyan gap"><div class="wrap">
   <h2 class="rv">How much of what people see is intentional, and how much is simply there?</h2>
@@ -94,33 +146,17 @@
   <p class="rv">Great work doesn’t always find its buyers. Often the gap isn’t quality. It’s how the work is presented, positioned, and put in front of the right people. That’s the gap I close.</p>
 </div></section>
 
-<section class="paper"><div class="wrap">
-  <h2 class="rv statement">I bring a <em>transdisciplinary view</em> to the art market, connecting <em>creative value</em> with <em>commercial results</em>.</h2>
-  <p class="rv" style="margin-top:clamp(2rem,5vw,3.5rem);font-size:clamp(1.2rem,2.2vw,1.7rem);line-height:1.4">I’ve spent 9 years inside the contemporary art world, and I work across styles, markets, and audiences. That range is my advantage. I can see what a collector responds to, what a gallery’s program is missing, and how an artist’s work can be framed so its value is clear from the first look.</p>
-</div></section>
-
-<section class="dark"><div class="wrap">
-  <h2 class="rv" style="margin-bottom:clamp(2.5rem,6vw,4rem)">What I do</h2>
-  <div class="row rv"><i style="background:var(--pink)"></i><div><h3>Sharpen the story</h3></div></div>
-  <div class="row rv"><i style="background:var(--lime)"></i><div><h3>Refine the presentation</h3><p>Pricing, curation, and visual identity, so everything signals the same level of quality.</p></div></div>
-  <div class="row rv"><i style="background:var(--cyan)"></i><div><h3>Make the work legible to buyers</h3><p>I show how a collector sees the work, so the right people recognize its value.</p></div></div>
-  <div class="row rv"><i style="background:var(--paper)"></i><div><h3>Build durability into the practice</h3><p>Not a single good month, but a practice that holds and keeps growing.</p></div></div>
-</div></section>
-
-<section class="paper"><div class="wrap">
-  <h2 class="rv">How I work</h2>
-  <p class="rv" style="margin-top:1.6rem">I work with galleries and artists who are ready to grow. My fees are tied to the results I create, usually a retainer plus a share of the sales I help generate.</p>
-  <p class="quote rv">When you earn more, so do I.</p>
-</div></section>
-
 <section class="dark"><div class="wrap">
   <h2 class="rv">Let’s talk</h2>
-  <p class="rv" style="margin-top:1.6rem">If you want your work to reach the people who will value it, I’d like to hear about it.</p>
-  <a class="mail rv" href="mailto:moenssacha@gmail.com">Contact me</a>
+  <p class="rv" style="margin-top:1.6rem">Interested in learning more, or curious what this could look like for your work? Get in touch.</p>
+  <div class="reach rv">
+    <a href="https://wa.me/32471681279"><i style="background:var(--pink)"></i><span><span class="k">WhatsApp</span><span class="v">+32 471 68 12 79</span></span></a>
+    <a href="mailto:moenssacha@gmail.com"><i style="background:var(--lime)"></i><span><span class="k">Email</span><span class="v">moenssacha@gmail.com</span></span></a>
+  </div>
   <ul class="words" aria-hidden="true"><li>negative space</li><li>value</li><li>story</li><li>collectors</li><li>silence</li><li>pricing</li><li>threshold</li><li>positioning</li><li>taste</li><li>paradox</li><li>curation</li><li>desire</li><li>worth</li><li>wonder</li><li>trust</li><li>range</li></ul>
   <div class="bg">
-    <p>My training spans art, science, business, and events.</p>
-    <ul><li>Advanced transdisciplinary studies at VUB</li><li>Artscience Advisor, CLEA</li><li>Master’s in Sports &amp; Event Management</li><li>Electives in Business Innovation, Marketing Communication &amp; Entrepreneurship</li></ul>
+    <p>Training across art, science, business, and events.</p>
+    <ul><li>Advanced transdisciplinary studies at VUB</li><li>Artscience Advisor, CLEA</li><li>Master’s in Sports &amp; Event Management</li><li>Electives in Business Innovation, Marketing Communication, Entrepreneurship, Architecture &amp; Spatial Design</li></ul>
   </div>
   <footer>“I am large, I contain multitudes.” Walt Whitman</footer>
 </div></section>
