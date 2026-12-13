@@ -3,239 +3,135 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sacha Moens – I help artists and galleries sell more of the work they believe in.</title>
-<meta name="description" content="I help artists and galleries sell more of the work they believe in. Transdisciplinary advice on presentation, positioning and sales for contemporary artists and galleries.">
+<title>Sacha Moens – I help artists and galleries sell more of the work they believe in</title>
+<meta name="description" content="I help artists and galleries sell more of the work they believe in. Transdisciplinary advice on presentation, positioning and durability for contemporary art.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-  :root { color-scheme: dark; --sans: "Avenir Next", "Helvetica Neue", "Segoe UI", Helvetica, Arial, sans-serif; --serif: "Iowan Old Style", Palatino, Georgia, serif; }
+  :root { --ink: #121212; --paper: #f9f8f4; --pink: #ff2d87; --lime: #c6ff00; --cyan: #00e5ff; --font: "Space Grotesk", "Helvetica Neue", Arial, sans-serif; --pad: clamp(1.4rem, 5vw, 4rem); }
   * { box-sizing: border-box; }
-  html, body { margin: 0; background: #03040b; color: #cfe9ff; font-family: var(--sans); overflow-x: hidden; }
-  .aurora { position: fixed; left: 50%; top: 46%; width: 130vmax; height: 130vmax; translate: -50% -50%; filter: blur(80px); mix-blend-mode: screen; pointer-events: none; animation: spin 90s linear infinite; }
-  .a1 { background: conic-gradient(transparent, rgba(0,200,255,.20), transparent 32%, rgba(190,70,255,.22) 55%, transparent 74%, rgba(255,90,150,.16), transparent); }
-  .a2 { width: 100vmax; height: 100vmax; background: conic-gradient(from 90deg, transparent, rgba(80,120,255,.22), transparent 40%, rgba(0,255,200,.12) 62%, transparent 80%); animation-duration: 140s; animation-direction: reverse; }
-  @keyframes spin { to { rotate: 360deg; } }
-  .ring { position: fixed; left: 50%; top: 46%; border: 1px solid rgba(150,210,255,.15); border-radius: 50%; pointer-events: none; box-shadow: 0 0 30px rgba(100,180,255,.06), inset 0 0 30px rgba(180,100,255,.05); animation: spin 70s linear infinite; }
-  .r1 { width: min(96vw, 96vh); height: min(28vw, 28vh); translate: -50% -50%; transform: rotate(-20deg); }
-  .r2 { width: min(80vw, 80vh); aspect-ratio: 1; translate: -50% -50%; border-color: rgba(210,150,255,.10); animation-duration: 110s; animation-direction: reverse; }
-  .r3 { width: min(112vw, 112vh); aspect-ratio: 1; translate: -50% -50%; border-color: rgba(120,255,230,.06); animation-duration: 160s; }
-  #fx { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-  .vig { position: fixed; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 50% 46%, transparent 50%, rgba(0,0,6,.78) 100%); }
-  ul.cloud { list-style: none; margin: 0; padding: 4rem 1.5rem 6rem; display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem 1.6rem; }
-  .cloud li { white-space: nowrap; font-weight: 200; letter-spacing: .07em; cursor: default; text-shadow: 0 0 16px currentColor; }
-  .s0 { font-size: .75rem; } .s1 { font-size: 1rem; } .s2 { font-size: 1.4rem; } .s3 { font-size: 2rem; } .s4 { font-size: 2.8rem; }
-  .sphere .stage { position: fixed; inset: 0; touch-action: pan-y; }
-  .sphere ul.cloud { position: absolute; inset: 0; padding: 0; display: block; }
-  .sphere .cloud li { position: absolute; left: 50%; top: 46%; will-change: transform, opacity, filter; }
-  .cloud li:hover { color: #fff !important; filter: none !important; text-shadow: 0 0 20px #fff, 0 0 50px #7df, 0 0 90px #c6f; }
-  .core { position: fixed; left: 50%; top: 46%; translate: -50% -50%; z-index: 500; pointer-events: none; text-align: center; padding: 2.2rem 3rem; background: radial-gradient(ellipse, rgba(3,4,11,.78) 0%, rgba(3,4,11,.45) 45%, transparent 72%); animation: rise 2.6s cubic-bezier(.2,.7,.2,1) 1.2s both; }
-  .core { letter-spacing: .38em; }
-  .core::before, .core::after { content: ""; position: absolute; left: 50%; top: 50%; border-radius: 50%; pointer-events: none; }
-  .core::before { width: 112%; height: 190%; translate: -50% -50%; border: 1px dashed rgba(255,215,150,.38); animation: spin 70s linear infinite; }
-  .core::after { width: 136%; height: 95%; translate: -50% -50%; transform: rotate(-12deg); border: 1px solid rgba(255,215,150,.20); animation: spin 110s linear infinite reverse; }
-  .core span { display: block; padding-left: .38em; font: 400 clamp(1.2rem, 3.2vw, 2.4rem) var(--serif); color: transparent; -webkit-text-fill-color: transparent; background: linear-gradient(100deg, #ffe7a6, #ffb7d5, #b9a2ff, #9be8ff, #ffe7a6); background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; animation: sheen 16s linear infinite; filter: drop-shadow(0 0 12px rgba(255,205,130,.55)) drop-shadow(0 0 38px rgba(180,110,255,.55)); }
-  .core small { display: block; max-width: 24rem; margin: 1.1rem auto 0; font: italic 300 clamp(.82rem, 1.5vw, 1.05rem)/1.5 var(--serif); letter-spacing: .14em; color: rgba(215,232,255,.78); text-shadow: 0 0 18px rgba(3,4,11,.9); }
-  @keyframes sheen { to { background-position: -300% 0; } }
-  @media (prefers-reduced-motion: reduce) { .core span, .core::before, .core::after { animation: none; } }
-  @keyframes rise { from { opacity: 0; scale: .85; letter-spacing: .9em; } to { opacity: 1; scale: 1; } }
-  @media (prefers-reduced-motion: reduce) { .core { animation: none; } }
-  blockquote { position: fixed; left: 0; right: 0; bottom: 1.5rem; margin: 0; padding: 0 1.5rem; text-align: center; font: italic 300 1.05rem var(--serif); letter-spacing: .06em; color: rgba(200,220,255,.6); pointer-events: none; }
-  blockquote cite { display: block; margin-top: .35rem; font: 200 .72rem var(--sans); letter-spacing: .2em; color: rgba(200,220,255,.32); }
-  @media (prefers-reduced-motion: reduce) { .aurora, .ring { animation: none; } }
-  #hero { position: fixed; inset: 0; z-index: 500; pointer-events: none; }
-  .cue { position: fixed; left: 50%; bottom: 4.6rem; width: 1px; height: 38px; background: linear-gradient(rgba(200,225,255,0), rgba(200,225,255,.6)); animation: cue 3.2s ease-in-out infinite; }
-  @keyframes cue { 0%, 100% { opacity: .25; } 50% { opacity: .9; } }
-  main { position: relative; z-index: 300; pointer-events: none; }
-  main a { pointer-events: auto; }
-  .arrival { height: 100vh; height: 100svh; }
-  .quiet { min-height: 90vh; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 3rem; padding: 6rem 1.5rem; text-align: center; }
-  .quiet p { margin: 0; max-width: 40rem; font: 300 clamp(1.6rem, 4vw, 3rem)/1.35 var(--serif); color: #e9f2ff; text-shadow: 0 0 40px rgba(120,170,255,.35); }
-  .quiet p.md { font-size: clamp(1.25rem, 2.7vw, 1.9rem); line-height: 1.55; }
-  .quiet p.line { font-size: clamp(1.2rem, 2.4vw, 1.7rem); line-height: 1.5; }
-  .quiet em { display: block; margin-bottom: .4rem; font: italic 300 1rem var(--serif); letter-spacing: .2em; color: #9be8ff; }
-  .quiet p.strip { font: 200 .9rem/2.2 var(--sans); letter-spacing: .14em; color: rgba(190,215,255,.6); text-shadow: none; }
-  .quiet p.foot { font: 200 .78rem var(--sans); letter-spacing: .12em; color: rgba(190,215,255,.4); text-shadow: none; }
-  .door h2, .quiet h2 { margin: 0; font: 400 clamp(1rem, 2.2vw, 1.4rem) var(--serif); letter-spacing: .32em; color: #ffe7a6; text-shadow: 0 0 24px rgba(255,205,130,.5); }
-  .door a { font: 300 clamp(1.5rem, 3vw, 2.2rem) var(--serif); color: #fff; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .3em; text-decoration-color: rgba(155,232,255,.6); transition: text-shadow .3s; }
-  .door a:hover, .door a:focus-visible { text-shadow: 0 0 20px #fff, 0 0 46px #7df; outline: none; }
-  .rv { opacity: 0; translate: 0 1.4rem; transition: opacity 1.8s ease, translate 1.8s ease; }
-  .rv.in { opacity: 1; translate: 0 0; }
-  @media (prefers-reduced-motion: reduce) { .rv { opacity: 1; translate: none; transition: none; } .cue { animation: none; } }
-  .quiet ul.lst { list-style: none; margin: 0; padding: 0; max-width: 40rem; font: 300 clamp(1.1rem, 2.2vw, 1.5rem)/1.5 var(--serif); color: #e9f2ff; text-shadow: 0 0 40px rgba(120,170,255,.35); }
-  .quiet ul.lst li { margin-bottom: 1.5rem; } .quiet ul.lst li:last-child { margin-bottom: 0; }
-  .quiet ul.lst b { display: block; font: italic 300 1.05rem var(--serif); letter-spacing: .14em; color: #9be8ff; }
-  .quiet ul.sm { font-size: clamp(1rem, 1.9vw, 1.3rem); } .quiet ul.sm li { margin-bottom: .9rem; }
-  .ph { color: #ffe7a6; border-bottom: 1px dashed rgba(255,231,166,.6); }
+  html { background: var(--ink); scroll-behavior: smooth; }
+  body { margin: 0; font: 500 clamp(1.05rem, 1.7vw, 1.3rem)/1.5 var(--font); color: var(--paper); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; } a:focus-visible { outline: 3px solid var(--pink); outline-offset: 5px; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 var(--pad); }
+  section { padding: clamp(4.5rem, 11vw, 9rem) 0; }
+  h1, h2 { margin: 0; font-weight: 700; letter-spacing: -.03em; line-height: 1.02; }
+  h1 { font-size: clamp(2.5rem, 8vw, 6.6rem); max-width: 12em; }
+  h2 { font-size: clamp(2rem, 5.4vw, 4.2rem); max-width: 14em; }
+  p { margin: 0 0 1.1em; max-width: 34em; } p:last-child { margin-bottom: 0; }
+  .dark { background: var(--ink); color: var(--paper); } .paper { background: var(--paper); color: var(--ink); }
+  .cyan { background: var(--cyan); color: var(--ink); } .lime { background: var(--lime); color: var(--ink); }
+
+  .hero { min-height: 100svh; display: flex; flex-direction: column; padding: 1.6rem 0 clamp(2.5rem, 6vw, 4.5rem); }
+  .hero .wrap { flex: 1; display: flex; flex-direction: column; width: 100%; }
+  .top { display: flex; justify-content: space-between; align-items: center; font-size: .95rem; }
+  .top a { display: flex; align-items: center; gap: .7rem; text-decoration: none; }
+  .top i { width: 1.5rem; height: 1.5rem; background: var(--pink); }
+  .hero .mid { margin-top: auto; padding-top: 4rem; }
+  .sub { margin-top: 1.6rem; color: var(--lime); font-size: clamp(1.3rem, 2.8vw, 2.1rem); font-weight: 500; letter-spacing: -.01em; }
+  .bar { width: 9rem; height: .75rem; margin-top: clamp(3rem, 8vw, 6rem); background: var(--cyan); }
+
+  .stage { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 5vw, 5rem); margin: clamp(2.5rem, 6vw, 4.5rem) 0; }
+  .box { position: relative; aspect-ratio: 1; }
+  .calm { background: var(--ink); } .calm::after { content: ""; position: absolute; inset: 33%; border-radius: 50%; background: var(--pink); }
+  .box b { position: absolute; display: block; }
+  .tag { display: block; margin-top: .8rem; font-size: .9rem; }
+  .gap p { font-size: clamp(1.2rem, 2.2vw, 1.7rem); line-height: 1.4; }
+
+  .range { display: grid; grid-template-columns: auto 1fr; gap: 1rem clamp(2rem, 6vw, 6rem); align-items: start; }
+  .big { font-size: clamp(9rem, 26vw, 22rem); font-weight: 700; line-height: .8; letter-spacing: -.06em; color: var(--pink); }
+  .range p { font-size: clamp(1.2rem, 2.2vw, 1.7rem); line-height: 1.4; }
+
+  .row { display: grid; grid-template-columns: 3.2rem 1fr; gap: 0 1.2rem; padding: clamp(1.4rem, 3vw, 2.2rem) 0; border-top: 1px solid rgba(249,248,244,.22); }
+  .row:last-child { border-bottom: 1px solid rgba(249,248,244,.22); }
+  .row i { width: 1.6rem; height: 1.6rem; margin-top: .5rem; } .row h3 { margin: 0; font-size: clamp(1.5rem, 3.4vw, 2.6rem); line-height: 1.1; letter-spacing: -.02em; } .row p { margin: .5rem 0 0; opacity: .72; }
+  .list { margin-top: 2.5rem; padding: 0; list-style: none; font-size: clamp(1.2rem, 2.4vw, 1.8rem); font-weight: 700; letter-spacing: -.01em; line-height: 1.2; }
+  .list li { padding: .9rem 0; border-top: 3px solid var(--ink); }
+  .quote { margin-top: 2.5rem; font-size: clamp(1.6rem, 4.2vw, 3.2rem); font-weight: 700; letter-spacing: -.025em; line-height: 1.1; color: var(--pink); }
+  .mail { display: inline-block; margin-top: 2.2rem; font-size: clamp(1.6rem, 4.6vw, 3.6rem); font-weight: 700; letter-spacing: -.025em; line-height: 1.1; color: var(--lime); text-decoration-thickness: .08em; text-underline-offset: .18em; }
+  .mail:hover { color: var(--paper); }
+
+  .words { display: flex; flex-wrap: wrap; gap: .5rem; margin: 4rem 0 2.5rem; padding: 0; list-style: none; font-size: .85rem; }
+  .words li { padding: .3rem .8rem; color: var(--ink); }
+  .words li:nth-child(4n+1) { background: var(--pink); } .words li:nth-child(4n+2) { background: var(--paper); } .words li:nth-child(4n+3) { background: var(--cyan); } .words li:nth-child(4n) { background: var(--lime); }
+  footer { font-size: .9rem; opacity: .6; }
+
+  .rv { opacity: 0; transform: translateY(24px); transition: opacity .8s, transform .8s cubic-bezier(.2,.7,.2,1); } .rv.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { .rv { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+  @media (max-width: 700px) { .stage { grid-template-columns: 1fr; } .box { width: 80%; } .box.cl { margin-left: auto; } .range { grid-template-columns: 1fr; } }
 </style>
-<noscript><style>.rv { opacity: 1 !important; translate: none !important; }</style></noscript>
 </head>
 <body>
-<div class="aurora a1"></div><div class="aurora a2"></div>
-<div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
-<canvas id="fx"></canvas>
-<div class="vig"></div>
-<div class="stage">
-  <ul class="cloud" aria-label="Ideas that surround the work">
-    <li class="s2">negative space</li>
-    <li class="s3">value</li>
-    <li class="s3">story</li>
-    <li class="s3">collectors</li>
-    <li class="s2">silence</li>
-    <li class="s2">pricing</li>
-    <li class="s2">threshold</li>
-    <li class="s2">positioning</li>
-    <li class="s2">taste</li>
-    <li class="s2">paradox</li>
-    <li class="s2">curation</li>
-    <li class="s2">imagination</li>
-    <li class="s2">desire</li>
-    <li class="s2">worth</li>
-    <li class="s2">audience</li>
-    <li class="s2">wonder</li>
-    <li class="s2">presentation</li>
-    <li class="s2">systems</li>
-    <li class="s2">trust</li>
-    <li class="s2">doubt</li>
-    <li class="s2">recognition</li>
-    <li class="s2">canvas</li>
-    <li class="s2">translation</li>
-    <li class="s2">ambiguity</li>
-    <li class="s2">bridges</li>
-    <li class="s2">room</li>
-    <li class="s2">galleries</li>
-    <li class="s2">becoming</li>
-    <li class="s2">style</li>
-    <li class="s2">first look</li>
-    <li class="s2">open-endedness</li>
-    <li class="s2">the unseen</li>
-    <li class="s2">play</li>
-    <li class="s2">range</li>
-    <li class="s2">growth</li>
-    <li class="s2">sky</li>
-  </ul>
-</div>
-<div id="hero">
-<div class="core"><span>SACHA MOENS</span><small>I help artists and galleries sell more of the work they believe in.</small></div>
-<blockquote>“I am large, I contain multitudes.”<cite>WALT WHITMAN</cite></blockquote>
-<div class="cue"></div>
-</div>
 
-<main>
-  <section class="arrival"></section>
-  <section class="quiet"><p class="rv">I work in the negative space.</p></section>
-  <section class="quiet"><p class="md rv">Great work doesn’t always find its buyers. Often the gap isn’t quality. It’s how the work is presented, positioned, and put in front of the right people. That’s the gap I close.</p></section>
-  <section class="quiet"><p class="md rv">I’ve spent 9 years inside the contemporary art world, and I work across styles, markets, and audiences. That range is my advantage. I can see what a collector responds to, what a gallery’s program is missing, and how an artist’s work can be framed so its value is clear from the first look.</p></section>
-  <section class="quiet">
-    <h2 class="rv">What I do</h2>
-    <ul class="lst">
-      <li class="rv"><b>Sharpen the story</b>I help artists and galleries say clearly what makes the work worth owning.</li>
-      <li class="rv"><b>Refine the presentation</b>Pricing, curation, and visual identity, so everything signals the same level of quality.</li>
-      <li class="rv"><b>Make the work legible to buyers</b>I show how a collector sees the work, so the right people recognize its value.</li>
-      <li class="rv"><b>Build durability into the practice</b>Not a single good month, but a practice that holds and keeps growing.</li>
-    </ul>
-  </section>
-  <section class="quiet">
-    <h2 class="rv">Background</h2>
-    <p class="line rv">I bring a transdisciplinary view to the art market, connecting creative value with commercial results. My training spans art, science, business, and events:</p>
-    <ul class="lst sm rv">
-      <li>Advanced transdisciplinary studies at VUB</li>
-      <li>Artscience Advisor, CLEA</li>
-      <li>Master’s in Sports &amp; Event Management</li>
-      <li>Coursework in Business Innovation, Marketing Communication &amp; Entrepreneurship</li>
-    </ul>
-  </section>
-  <section class="quiet">
-    <h2 class="rv">How I work</h2>
-    <p class="md rv">I work with galleries and artists who are ready to grow. My fees are tied to the results I create, usually a retainer plus a share of the sales I help generate. When you earn more, so do I.</p>
-  </section>
-  <section class="quiet door">
-    <h2 class="rv">Let’s talk</h2>
-    <p class="md rv">If you want your work to reach the people who will value it, I’d like to hear about it.</p>
-    <p class="rv"><a href="mailto:moenssacha@gmail.com">Write a few lines about where you are</a></p>
-  </section>
-</main>
+<header class="hero dark">
+  <div class="wrap">
+    <div class="top"><span>Sacha Moens</span><a href="mailto:moenssacha@gmail.com">Write me <i></i></a></div>
+    <div class="mid">
+      <h1>I help artists and galleries sell more of the work they believe in.</h1>
+      <p class="sub">I work in the negative space.</p>
+      <div class="bar"></div>
+    </div>
+  </div>
+</header>
+
+<section class="cyan gap"><div class="wrap">
+  <h2 class="rv">How much of what people see is intentional, and how much is simply there?</h2>
+  <div class="stage rv">
+    <div><div class="box calm" role="img" aria-label="A single black square with one pink circle"></div><span class="tag">Intentional</span></div>
+    <div><div class="box cl" role="img" aria-label="A cluster of unrelated colored shapes">
+      <b style="left:2%;top:46%;width:46%;height:8%;background:var(--paper)"></b>
+      <b style="left:56%;top:6%;width:14%;height:44%;background:var(--ink)"></b>
+      <b style="left:10%;top:12%;width:26%;height:26%;border-radius:50%;background:var(--lime)"></b>
+      <b style="left:40%;top:60%;width:54%;height:10%;background:var(--pink)"></b>
+      <b style="left:6%;top:70%;width:28%;height:22%;background:var(--paper)"></b>
+      <b style="left:78%;top:20%;width:18%;height:18%;background:var(--pink)"></b>
+      <b style="left:44%;top:78%;width:30%;height:14%;background:var(--ink)"></b>
+    </div><span class="tag">Simply there</span></div>
+  </div>
+  <p class="rv">Great work doesn’t always find its buyers. Often the gap isn’t quality. It’s how the work is presented, positioned, and put in front of the right people. That’s the gap I close.</p>
+</div></section>
+
+<section class="paper"><div class="wrap range">
+  <div class="big rv" aria-hidden="true">9</div>
+  <p class="rv">I’ve spent 9 years inside the contemporary art world, and I work across styles, markets, and audiences. That range is my advantage. I can see what a collector responds to, what a gallery’s program is missing, and how an artist’s work can be framed so its value is clear from the first look.</p>
+</div></section>
+
+<section class="dark"><div class="wrap">
+  <h2 class="rv" style="margin-bottom:clamp(2.5rem,6vw,4rem)">What I do</h2>
+  <div class="row rv"><i style="background:var(--pink)"></i><div><h3>Sharpen the story</h3><p>I help artists and galleries say clearly what makes the work worth owning.</p></div></div>
+  <div class="row rv"><i style="background:var(--lime)"></i><div><h3>Refine the presentation</h3><p>Pricing, curation, and visual identity, so everything signals the same level of quality.</p></div></div>
+  <div class="row rv"><i style="background:var(--cyan)"></i><div><h3>Make the work legible to buyers</h3><p>I show how a collector sees the work, so the right people recognize its value.</p></div></div>
+  <div class="row rv"><i style="background:var(--paper)"></i><div><h3>Build durability into the practice</h3><p>Not a single good month, but a practice that holds and keeps growing.</p></div></div>
+</div></section>
+
+<section class="lime"><div class="wrap">
+  <h2 class="rv">Background</h2>
+  <p class="rv" style="margin-top:1.6rem">I bring a transdisciplinary view to the art market, connecting creative value with commercial results. My training spans art, science, business, and events:</p>
+  <ul class="list rv">
+    <li>Advanced transdisciplinary studies at VUB</li><li>Artscience Advisor, CLEA</li><li>Master’s in Sports &amp; Event Management</li><li style="border-bottom:3px solid var(--ink)">Coursework in Business Innovation, Marketing Communication &amp; Entrepreneurship</li>
+  </ul>
+</div></section>
+
+<section class="paper"><div class="wrap">
+  <h2 class="rv">How I work</h2>
+  <p class="rv" style="margin-top:1.6rem">I work with galleries and artists who are ready to grow. My fees are tied to the results I create, usually a retainer plus a share of the sales I help generate.</p>
+  <p class="quote rv">When you earn more, so do I.</p>
+</div></section>
+
+<section class="dark"><div class="wrap">
+  <h2 class="rv">Let’s talk</h2>
+  <p class="rv" style="margin-top:1.6rem">If you want your work to reach the people who will value it, I’d like to hear about it.</p>
+  <a class="mail rv" href="mailto:moenssacha@gmail.com">Write a few lines about where you are</a>
+  <ul class="words" aria-hidden="true"><li>negative space</li><li>value</li><li>story</li><li>collectors</li><li>silence</li><li>pricing</li><li>threshold</li><li>positioning</li><li>taste</li><li>paradox</li><li>curation</li><li>desire</li><li>worth</li><li>wonder</li><li>trust</li><li>range</li></ul>
+  <footer>“I am large, I contain multitudes.” Walt Whitman</footer>
+</div></section>
+
 <script>
 (function () {
-  var stage = document.querySelector('.stage'), cv = document.getElementById('fx'), c = cv.getContext('2d');
-  var items = [].slice.call(document.querySelectorAll('.cloud li')), n = items.length;
-  var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.documentElement.classList.add('sphere');
-  var mult = { s0: .9, s1: 1, s2: 1.15, s3: 1.5, s4: 1.8 }, dpr = Math.min(devicePixelRatio || 1, 2);
-  var pts = items.map(function (e, i) {
-    var y = 1 - 2 * (i + .5) / n, r = Math.sqrt(1 - y * y), p = i * Math.PI * (3 - Math.sqrt(5));
-    return { x: Math.cos(p) * r, y: y, z: Math.sin(p) * r };
-  });
-  var stars = []; for (var k = 0; k < 220; k++) stars.push({ x: Math.random(), y: Math.random(), z: .2 + Math.random() * .8, p: Math.random() * 6.28 });
-  var W, H, R, cw = 150, ch = 40, HW = [], HH = [], ay = .5, ax = .3, vy = .035, vx = 0, tvy = .0025, tvx = 0, drag = false, hover = false, lx = 0, ly = 0, mx = -999, my = -999, shoot = null, t0 = null;
-  var X = [], Y = [], Z = [], SX = [], SY = [], D = [];
-  function size() {
-    W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr;
-    R = Math.min(W * .42, H * .36);
-    items.forEach(function (e, k) { e.style.fontSize = (R / 16 * mult[e.className.split(' ')[0]]) + 'px'; HW[k] = e.offsetWidth; HH[k] = e.offsetHeight; });
-    var fs = parseFloat(getComputedStyle(document.querySelector('.core span')).fontSize); var core = document.querySelector('.core'); cw = Math.max(fs * 6.2 + 20, core.offsetWidth / 2 + 10); ch = Math.max(fs * .9 + 14, core.offsetHeight / 2 + 6);
-  }
-  function frame(now) {
-    if (t0 === null) t0 = still ? now - 1e5 : now;
-    var op = Math.max(0, 1 - scrollY / (H * .6)), cull = op < .02 && !still; document.getElementById("hero").style.opacity = op.toFixed(3); var t = (now - t0) / 1000, ip = Math.min(1, t / 3.6), e = 1 - Math.pow(1 - ip, 3);
-    var spread = (1 + (1 - e) * 2.4) * (1 + .015 * Math.sin(t * .8)); e *= op;
-    if (!still) {
-      if (!drag && !hover) { vy += (tvy - vy) * .04; vx += (tvx - vx) * .04; }
-      else if (!drag) { vy *= .92; vx *= .92; }
-      if (!drag) { ay += vy; ax += vx; }
-      ax = Math.max(-.9, Math.min(.9, ax));
-    }
-    var cy = Math.cos(ay), sy = Math.sin(ay), cx = Math.cos(ax), sx = Math.sin(ax), mid = W / 2, top = H * .46;
-    for (var i = 0; i < (cull ? 0 : n); i++) {
-      var p = pts[i], x1 = p.x * cy + p.z * sy, z1 = -p.x * sy + p.z * cy, y2 = p.y * cx - z1 * sx, z2 = p.y * sx + z1 * cx, d = (z2 + 1) / 2;
-      X[i] = x1; Y[i] = y2; Z[i] = z2; D[i] = d;
-      SX[i] = mid + x1 * R * 1.25 * spread; SY[i] = top + y2 * R * spread;
-      var dm = Math.hypot(SX[i] - mx, SY[i] - my), boost = dm < 160 ? 1 + .55 * (1 - dm / 160) * d : 1, el = items[i], bl = (1 - d) * (1 - d) * 3;
-      el.style.transform = 'translate(-50%,-50%) translate(' + (SX[i] - mid).toFixed(1) + 'px,' + (SY[i] - top).toFixed(1) + 'px) scale(' + ((.5 + .8 * d) * boost).toFixed(3) + ')';
-      var sc = (.5 + .8 * d) * boost, ox = cw + HW[i] * sc / 2 - Math.abs(SX[i] - mid), oy = ch + HH[i] * sc / 2 - Math.abs(SY[i] - top), fd = (ox > 0 && oy > 0) ? 1 - Math.min(1, Math.min(ox, oy) / 50) : 1;
-      el.style.opacity = ((.1 + .9 * Math.pow(d, 1.4)) * e * fd * fd).toFixed(3);
-      el.style.color = 'hsl(' + (185 + (1 - d) * 120).toFixed(0) + ',92%,' + (58 + 16 * d).toFixed(0) + '%)';
-      el.style.filter = bl < .2 ? 'none' : 'blur(' + bl.toFixed(1) + 'px)';
-      el.style.zIndex = Math.round(z2 * 100) + 100;
-    }
-    c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H);
-    stars.forEach(function (s) {
-      var px = ((s.x * W - ay * 70 * s.z) % W + W) % W, py = s.y * H + ax * 50 * s.z, a = .2 + .5 * (.5 + .5 * Math.sin(t * 1.3 + s.p));
-      c.fillStyle = 'rgba(190,225,255,' + a.toFixed(2) + ')'; c.beginPath(); c.arc(px, py, .4 + s.z * 1.1, 0, 6.28); c.fill();
-    });
-    c.lineWidth = 1;
-    for (var a1 = 0; a1 < (cull ? 0 : n); a1++) for (var b = a1 + 1; b < n; b++) {
-      if (D[a1] < .3 || D[b] < .3) continue;
-      var dd = Math.hypot(X[a1] - X[b], Y[a1] - Y[b], Z[a1] - Z[b]);
-      if (dd < .62) { c.strokeStyle = 'rgba(140,210,255,' + ((1 - dd / .62) * .38 * Math.min(D[a1], D[b]) * e).toFixed(3) + ')'; c.beginPath(); c.moveTo(SX[a1], SY[a1]); c.lineTo(SX[b], SY[b]); c.stroke(); }
-    }
-    var pulse = .8 + .2 * Math.sin(t * 1.4), cg = c.createRadialGradient(mid, top, 0, mid, top, R * .7);
-    cg.addColorStop(0, 'rgba(200,230,255,' + (.28 * pulse * e).toFixed(3) + ')'); cg.addColorStop(.35, 'rgba(150,120,255,' + (.10 * e).toFixed(3) + ')'); cg.addColorStop(1, 'rgba(150,120,255,0)');
-    c.fillStyle = cg; c.fillRect(mid - R, top - R, R * 2, R * 2);
-    for (var q = 0; q < (cull ? 0 : n); q++) if (D[q] > .55) { c.strokeStyle = 'rgba(190,225,255,' + (.09 * D[q] * e).toFixed(3) + ')'; c.beginPath(); c.moveTo(mid, top); c.lineTo(SX[q], SY[q]); c.stroke(); }
-    if (mx > -900) { var g = c.createRadialGradient(mx, my, 0, mx, my, 200); g.addColorStop(0, 'rgba(120,210,255,.16)'); g.addColorStop(1, 'rgba(120,210,255,0)'); c.fillStyle = g; c.fillRect(mx - 200, my - 200, 400, 400); }
-    if (!still) {
-      if (!shoot && Math.random() < .004) shoot = { x: Math.random() * W * .7, y: Math.random() * H * .35, l: 1 };
-      if (shoot) {
-        var g2 = c.createLinearGradient(shoot.x, shoot.y, shoot.x - 90, shoot.y - 40); g2.addColorStop(0, 'rgba(255,255,255,' + shoot.l + ')'); g2.addColorStop(1, 'rgba(120,200,255,0)');
-        c.strokeStyle = g2; c.beginPath(); c.moveTo(shoot.x, shoot.y); c.lineTo(shoot.x - 90, shoot.y - 40); c.stroke();
-        shoot.x += 11; shoot.y += 5; shoot.l -= .018; if (shoot.l <= 0) shoot = null;
-      }
-      requestAnimationFrame(frame);
-    }
-  }
-  size(); addEventListener('resize', size);
-  if (!still) {
-    stage.addEventListener('pointerdown', function (ev) { drag = true; lx = ev.clientX; ly = ev.clientY; });
-    addEventListener('pointerup', function () { drag = false; });
-    addEventListener('pointermove', function (ev) {
-      mx = ev.clientX; my = ev.clientY;
-      if (drag) { vy = (ev.clientX - lx) * .006; vx = -(ev.clientY - ly) * .004; lx = ev.clientX; ly = ev.clientY; ay += vy; ax += vx; }
-      else { tvy = .0025 + (ev.clientX / W - .5) * .006; tvx = -(ev.clientY / H - .5) * .002; }
-    });
-    items.forEach(function (el) { el.addEventListener('mouseenter', function () { hover = true; }); el.addEventListener('mouseleave', function () { hover = false; }); });
-  }
-  var io = new IntersectionObserver(function (es) { es.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }); }, { threshold: .3 });
-  [].forEach.call(document.querySelectorAll('.rv'), function (el) { if (still) el.classList.add('in'); else io.observe(el); });
-  if (still) addEventListener('scroll', function () { requestAnimationFrame(frame); });
-  requestAnimationFrame(frame);
+  var els = document.querySelectorAll('.rv');
+  if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function (a) { a.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }); }, { threshold: .15 });
+  els.forEach(function (e) { io.observe(e); });
 })();
 </script>
 </body>
