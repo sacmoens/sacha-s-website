@@ -38,6 +38,7 @@
   .tag { display: block; margin-top: .8rem; font-size: .9rem; }
   .gap p { font-size: clamp(1.2rem, 2.2vw, 1.7rem); line-height: 1.4; }
 
+  .statement { max-width: 15em; font-size: clamp(2.2rem, 6.4vw, 5.4rem); } .statement em { font-style: normal; color: var(--pink); }
   .range { display: grid; grid-template-columns: auto 1fr; gap: 1rem clamp(2rem, 6vw, 6rem); align-items: start; }
   .big { font-size: clamp(9rem, 26vw, 22rem); font-weight: 700; line-height: .8; letter-spacing: -.06em; color: var(--pink); }
   .range p { font-size: clamp(1.2rem, 2.2vw, 1.7rem); line-height: 1.4; }
@@ -48,12 +49,14 @@
   .list { margin-top: 2.5rem; padding: 0; list-style: none; font-size: clamp(1.2rem, 2.4vw, 1.8rem); font-weight: 700; letter-spacing: -.01em; line-height: 1.2; }
   .list li { padding: .9rem 0; border-top: 3px solid var(--ink); }
   .quote { margin-top: 2.5rem; font-size: clamp(1.6rem, 4.2vw, 3.2rem); font-weight: 700; letter-spacing: -.025em; line-height: 1.1; color: var(--pink); }
-  .mail { display: inline-block; margin-top: 2.2rem; font-size: clamp(1.6rem, 4.6vw, 3.6rem); font-weight: 700; letter-spacing: -.025em; line-height: 1.1; color: var(--lime); text-decoration-thickness: .08em; text-underline-offset: .18em; }
+  .mail { display: inline-block; margin-top: 2.2rem; font-size: clamp(1.4rem, 5.2vw, 3.8rem); font-weight: 700; letter-spacing: -.025em; line-height: 1.1; color: var(--lime); overflow-wrap: anywhere; text-decoration-thickness: .08em; text-underline-offset: .18em; }
   .mail:hover { color: var(--paper); }
 
   .words { display: flex; flex-wrap: wrap; gap: .5rem; margin: 4rem 0 2.5rem; padding: 0; list-style: none; font-size: .85rem; }
   .words li { padding: .3rem .8rem; color: var(--ink); }
   .words li:nth-child(4n+1) { background: var(--pink); } .words li:nth-child(4n+2) { background: var(--paper); } .words li:nth-child(4n+3) { background: var(--cyan); } .words li:nth-child(4n) { background: var(--lime); }
+  .bg { margin-bottom: 2rem; padding-top: 1.5rem; border-top: 1px solid rgba(249,248,244,.22); font-size: .9rem; opacity: .7; }
+  .bg p { max-width: 42em; margin-bottom: .8rem; } .bg ul { margin: 0; padding: 0; list-style: none; } .bg li { display: inline; } .bg li + li::before { content: " · "; }
   footer { font-size: .9rem; opacity: .6; }
 
   .rv { opacity: 0; transform: translateY(24px); transition: opacity .8s, transform .8s cubic-bezier(.2,.7,.2,1); } .rv.in { opacity: 1; transform: none; }
@@ -91,25 +94,17 @@
   <p class="rv">Great work doesn’t always find its buyers. Often the gap isn’t quality. It’s how the work is presented, positioned, and put in front of the right people. That’s the gap I close.</p>
 </div></section>
 
-<section class="paper"><div class="wrap range">
-  <div class="big rv" aria-hidden="true">9</div>
-  <p class="rv">I’ve spent 9 years inside the contemporary art world, and I work across styles, markets, and audiences. That range is my advantage. I can see what a collector responds to, what a gallery’s program is missing, and how an artist’s work can be framed so its value is clear from the first look.</p>
+<section class="paper"><div class="wrap">
+  <h2 class="rv statement">I bring a <em>transdisciplinary view</em> to the art market, connecting <em>creative value</em> with <em>commercial results</em>.</h2>
+  <p class="rv" style="margin-top:clamp(2rem,5vw,3.5rem);font-size:clamp(1.2rem,2.2vw,1.7rem);line-height:1.4">I’ve spent 9 years inside the contemporary art world, and I work across styles, markets, and audiences. That range is my advantage. I can see what a collector responds to, what a gallery’s program is missing, and how an artist’s work can be framed so its value is clear from the first look.</p>
 </div></section>
 
 <section class="dark"><div class="wrap">
   <h2 class="rv" style="margin-bottom:clamp(2.5rem,6vw,4rem)">What I do</h2>
-  <div class="row rv"><i style="background:var(--pink)"></i><div><h3>Sharpen the story</h3><p>I help artists and galleries say clearly what makes the work worth owning.</p></div></div>
+  <div class="row rv"><i style="background:var(--pink)"></i><div><h3>Sharpen the story</h3></div></div>
   <div class="row rv"><i style="background:var(--lime)"></i><div><h3>Refine the presentation</h3><p>Pricing, curation, and visual identity, so everything signals the same level of quality.</p></div></div>
   <div class="row rv"><i style="background:var(--cyan)"></i><div><h3>Make the work legible to buyers</h3><p>I show how a collector sees the work, so the right people recognize its value.</p></div></div>
   <div class="row rv"><i style="background:var(--paper)"></i><div><h3>Build durability into the practice</h3><p>Not a single good month, but a practice that holds and keeps growing.</p></div></div>
-</div></section>
-
-<section class="lime"><div class="wrap">
-  <h2 class="rv">Background</h2>
-  <p class="rv" style="margin-top:1.6rem">I bring a transdisciplinary view to the art market, connecting creative value with commercial results. My training spans art, science, business, and events:</p>
-  <ul class="list rv">
-    <li>Advanced transdisciplinary studies at VUB</li><li>Artscience Advisor, CLEA</li><li>Master’s in Sports &amp; Event Management</li><li style="border-bottom:3px solid var(--ink)">Coursework in Business Innovation, Marketing Communication &amp; Entrepreneurship</li>
-  </ul>
 </div></section>
 
 <section class="paper"><div class="wrap">
@@ -121,8 +116,12 @@
 <section class="dark"><div class="wrap">
   <h2 class="rv">Let’s talk</h2>
   <p class="rv" style="margin-top:1.6rem">If you want your work to reach the people who will value it, I’d like to hear about it.</p>
-  <a class="mail rv" href="mailto:moenssacha@gmail.com">Write a few lines about where you are</a>
+  <a class="mail rv" href="mailto:moenssacha@gmail.com">Contact me</a>
   <ul class="words" aria-hidden="true"><li>negative space</li><li>value</li><li>story</li><li>collectors</li><li>silence</li><li>pricing</li><li>threshold</li><li>positioning</li><li>taste</li><li>paradox</li><li>curation</li><li>desire</li><li>worth</li><li>wonder</li><li>trust</li><li>range</li></ul>
+  <div class="bg">
+    <p>My training spans art, science, business, and events.</p>
+    <ul><li>Advanced transdisciplinary studies at VUB</li><li>Artscience Advisor, CLEA</li><li>Master’s in Sports &amp; Event Management</li><li>Electives in Business Innovation, Marketing Communication &amp; Entrepreneurship</li></ul>
+  </div>
   <footer>“I am large, I contain multitudes.” Walt Whitman</footer>
 </div></section>
 
