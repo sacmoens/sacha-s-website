@@ -1,173 +1,211 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sacha Moens – I help artists and galleries sell more of the work they believe in</title>
-<meta name="description" content="I help artists and galleries sell more of the work they believe in. Transdisciplinary advice on presentation, positioning and durability for artists, galleries and art fairs.">
+<title>Sacha Moens – Independent Curator &amp; Art Advisor</title>
+<meta name="description" content="Sacha Moens is an independent curator and art advisor working with artists and galleries on curatorial development, exhibition presentation and positioning. Based in Belgium.">
+<link rel="canonical" href="https://www.sachamoens.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sacha Moens – Independent Curator &amp; Art Advisor">
+<meta property="og:description" content="I help artists and galleries bring their work into focus. Working in the negative space.">
+<meta name="theme-color" content="#9BD8D0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Crect width='8' height='8' fill='%239BD8D0'/%3E%3Crect x='4' y='4' width='2.5' height='2' fill='%23F26F5A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Sacha Moens","jobTitle":"Independent Curator & Art Advisor","url":"https://www.sachamoens.com/","email":"moenssacha@gmail.com"}</script>
 <style>
-  :root { --ink: #121212; --paper: #f9f8f4; --pink: #ff2d87; --lime: #c6ff00; --cyan: #00e5ff; --font: "Space Grotesk", "Helvetica Neue", Arial, sans-serif; --pad: clamp(1.4rem, 5vw, 4rem); }
-  * { box-sizing: border-box; }
-  html { background: var(--ink); scroll-behavior: smooth; }
-  body { margin: 0; font: 500 clamp(1.05rem, 1.7vw, 1.3rem)/1.5 var(--font); color: var(--paper); -webkit-font-smoothing: antialiased; }
-  a { color: inherit; } a:focus-visible { outline: 3px solid var(--pink); outline-offset: 5px; }
-  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 var(--pad); }
-  section { padding: clamp(4.5rem, 11vw, 9rem) 0; }
-  h1, h2 { margin: 0; font-weight: 700; letter-spacing: -.03em; line-height: 1.02; }
-  h1 { font-size: clamp(2.5rem, 8vw, 6.6rem); max-width: 12em; }
-  h2 { font-size: clamp(2rem, 5.4vw, 4.2rem); max-width: 14em; }
-  p { margin: 0 0 1.1em; max-width: 34em; } p:last-child { margin-bottom: 0; }
-  .dark { background: var(--ink); color: var(--paper); } .paper { background: var(--paper); color: var(--ink); }
-  .cyan { background: var(--cyan); color: var(--ink); } .pink { background: var(--pink); color: var(--ink); } .lime { background: var(--lime); color: var(--ink); }
+:root{--ink:#143A4A;--paper:#FAF6EC;--aqua:#9BD8D0;--sand:#F0E2C8;--coral:#FF9C85;--sea:#A9D4E6;--foam:#C9EDE1;--teal:#1E7C84;--reef:#F26F5A;--font:"Space Grotesk","Helvetica Neue",Arial,sans-serif;--pad:clamp(1.25rem,4.5vw,4rem)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--ink)}
+body{margin:0;font:500 clamp(1rem,1.2vw,1.125rem)/1.6 var(--font);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.skip{position:absolute;left:var(--pad);top:-5rem;z-index:9;padding:.6rem 1rem;background:var(--paper);color:var(--ink)}.skip:focus{top:1rem}
+h1,h2,h3{margin:0;font:700 1em/1.02 var(--font);letter-spacing:-.03em}
+p{margin:0 0 1.1em;max-width:36em}p:last-child{margin-bottom:0}
+section{padding:clamp(5rem,12vw,10rem) var(--pad)}
+.g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(.75rem,2vw,2rem);max-width:1480px;margin-inline:auto}
+.g>*{grid-column:1/-1}
+.aqua{background:var(--aqua)}.sand{background:var(--sand)}.sea{background:var(--sea)}.coral{background:var(--coral)}.foam{background:var(--foam)}
+.lead{font:500 clamp(1.15rem,1.9vw,1.5rem)/1.45 var(--font)}
+.lead p{max-width:30em}
 
-  .hero { min-height: 100svh; display: flex; flex-direction: column; padding: 1.6rem 0 clamp(2.5rem, 6vw, 4.5rem); }
-  .hero .wrap { flex: 1; display: flex; flex-direction: column; width: 100%; }
-  .top { display: flex; justify-content: space-between; align-items: center; font-size: .95rem; }
-  .top a { display: flex; align-items: center; gap: .7rem; text-decoration: none; }
-  .top i { width: 1.5rem; height: 1.5rem; background: var(--pink); }
-  .hero .mid { margin-top: auto; padding-top: 4rem; }
-  .sub { margin-top: 1.6rem; color: var(--lime); font-size: clamp(1.3rem, 2.8vw, 2.1rem); font-weight: 500; letter-spacing: -.01em; }
-  .who { display: flex; flex-wrap: wrap; gap: .6rem; margin: 2rem 0 0; padding: 0; list-style: none; font-size: clamp(1rem, 2vw, 1.3rem); font-weight: 700; color: var(--ink); }
-  .who li { padding: .35rem 1.1rem; } .who li:nth-child(1) { background: var(--pink); } .who li:nth-child(2) { background: var(--lime); } .who li:nth-child(3) { background: var(--cyan); }
-  .aud { margin-top: 2rem; max-width: 34em; font-size: clamp(1rem, 1.6vw, 1.2rem); line-height: 1.45; color: rgba(249,248,244,.85); }
-  .aud p { margin: 0 0 .7rem; } .aud b { font-weight: 700; }
-  .bar { width: 9rem; height: .75rem; margin-top: clamp(3rem, 8vw, 6rem); background: var(--cyan); }
+/* hero */
+.hero{min-height:100svh;display:flex;flex-direction:column;padding:1.4rem var(--pad) clamp(2.5rem,6vw,5rem)}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 1.5rem;width:100%;max-width:1480px;margin:0 auto clamp(3rem,8vw,6rem);font-size:.95rem}
+nav ul{display:flex;flex-wrap:wrap;gap:.3rem clamp(1rem,2.5vw,2.2rem);margin:0;padding:0;list-style:none}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+.hero>.g{flex:1;align-content:end;row-gap:clamp(2rem,5vw,4rem)}
+.hero h1{font-size:clamp(2.6rem,7vw,6.4rem);animation:focus 1.8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes focus{from{filter:blur(12px);opacity:.15}to{filter:none;opacity:1}}
+.wall{position:relative;aspect-ratio:5/4}
+.wall b{position:absolute;display:block}
+.w1{left:0;top:8%;width:46%;height:62%;background:var(--sand);border-radius:999px 999px 0 0}
+.w2{left:52%;top:0;width:30%;aspect-ratio:1;background:var(--reef);border-radius:50%}
+.w3{left:38%;top:74%;width:62%;height:22%;background:var(--teal);border-radius:999px}
+.w4{left:52%;top:38%;width:40%;height:30%;border:1.5px solid var(--ink);border-radius:50%}
+.w5{left:4%;top:76%;width:14%;aspect-ratio:1;background:var(--paper);border-radius:50%}
+.role{margin:0 0 1rem;font-weight:500;font-size:1.1rem}
+.hero-foot p:not(.role){font:500 clamp(1.1rem,1.7vw,1.35rem)/1.45 var(--font)}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2rem;margin-top:2rem}
+.btn{display:inline-block;padding:.8rem 1.4rem;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:500}
+.btn:hover{background:var(--teal)}
 
-  .stage { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 5vw, 5rem); margin: clamp(2.5rem, 6vw, 4.5rem) 0; }
-  .box { position: relative; aspect-ratio: 1; }
-  .calm { background: var(--ink); } .calm::after { content: ""; position: absolute; inset: 33%; border-radius: 50%; background: var(--pink); }
-  .box b { position: absolute; display: block; }
-  .tag { display: block; margin-top: .8rem; font-size: .9rem; }
-  .gap p { font-size: clamp(1.2rem, 2.2vw, 1.7rem); line-height: 1.4; }
+/* concept */
+.concept h2{font-size:clamp(2.8rem,9vw,8.5rem);max-width:9em}
+.void{position:relative;aspect-ratio:3/4;margin-top:2rem;background:var(--paper)}
+.void::after{content:"";position:absolute;left:14%;bottom:12%;width:17%;height:13%;background:var(--reef)}
+.concept .end{margin-top:2.5rem;font:700 clamp(1.8rem,4.2vw,3.8rem)/1.08 var(--font);letter-spacing:-.025em;max-width:14em}
 
-  .statement { max-width: 15em; font-size: clamp(2.2rem, 6.4vw, 5.4rem); } .statement em { font-style: normal; padding: 0 .12em; background: var(--ink); color: var(--lime); }
-  .negspace h2 { max-width: 11em; } .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem clamp(2rem, 6vw, 6rem); margin-top: clamp(2rem, 5vw, 3.5rem); } .cols p { margin: 0; font-size: clamp(1.15rem, 2vw, 1.5rem); line-height: 1.5; } .cols .after { grid-column: 1 / -1; max-width: 36em; } .cols .end { grid-column: 1 / -1; margin-top: 1.5rem; font-size: clamp(1.4rem, 3vw, 2.3rem); font-weight: 700; letter-spacing: -.02em; line-height: 1.15; max-width: 22em; }
-  .range { display: grid; grid-template-columns: auto 1fr; gap: 1rem clamp(2rem, 6vw, 6rem); align-items: start; }
-  .big { font-size: clamp(9rem, 26vw, 22rem); font-weight: 700; line-height: .8; letter-spacing: -.06em; color: var(--pink); }
-  .range p { font-size: clamp(1.2rem, 2.2vw, 1.7rem); line-height: 1.4; }
+/* services */
+.svc h2{font-size:clamp(2.3rem,5.4vw,4.8rem)}
+.svc ol{margin:clamp(3rem,7vw,6rem) 0 0;padding:0;list-style:none}
+.svc li{display:grid;grid-template-columns:3.6rem 1fr;gap:0 1rem;padding:1.4rem 0 2.6rem;border-top:1px solid var(--ink);margin-left:calc(var(--i)*.75rem)}
+.svc li>span{font:700 2.4rem/1 var(--font);color:var(--teal)}
+.svc h3{font-size:clamp(1.6rem,3vw,2.6rem)}
+.svc li p{margin-top:.8rem;max-width:30em}
+.fee{margin-top:2rem;font-size:.95rem;opacity:.8;max-width:30em}
 
-  .lede { margin: 1.6rem 0 clamp(2.5rem, 6vw, 4rem); max-width: 30em; font-size: clamp(1.2rem, 2.2vw, 1.7rem); line-height: 1.4; }
-  .row { display: grid; grid-template-columns: 3.2rem 1fr; gap: 0 1.2rem; padding: clamp(1.4rem, 3vw, 2.2rem) 0; border-top: 1px solid rgba(249,248,244,.22); }
-  .row:last-child { border-bottom: 1px solid rgba(249,248,244,.22); }
-  .row i { width: 1.6rem; height: 1.6rem; margin-top: .5rem; } .row h3 { margin: 0; font-size: clamp(1.5rem, 3.4vw, 2.6rem); line-height: 1.1; letter-spacing: -.02em; } .row p { margin: .5rem 0 0; opacity: .72; }
-  .list { margin-top: 2.5rem; padding: 0; list-style: none; font-size: clamp(1.2rem, 2.4vw, 1.8rem); font-weight: 700; letter-spacing: -.01em; line-height: 1.2; }
-  .list li { padding: .9rem 0; border-top: 3px solid var(--ink); }
-  .steps { margin: clamp(1.8rem, 4vw, 3rem) 0 0; max-width: none; font-size: clamp(2.3rem, 7vw, 5.6rem); font-weight: 700; letter-spacing: -.035em; line-height: 1.02; } .steps span { display: block; }
-  .eye { margin: clamp(1.6rem, 4vw, 3rem) 0 clamp(2rem, 5vw, 3.5rem); max-width: 14em; font-size: clamp(1.9rem, 5vw, 3.8rem); font-weight: 700; letter-spacing: -.03em; line-height: 1.05; }
-  .quote { margin-top: 2.5rem; font-size: clamp(1.6rem, 4.2vw, 3.2rem); font-weight: 700; letter-spacing: -.025em; line-height: 1.1; color: var(--ink); }
-  .reach { margin-top: clamp(2.2rem, 5vw, 3.5rem); }
-  .reach a { display: grid; grid-template-columns: 1.6rem 1fr; gap: 0 1.2rem; padding: clamp(1.3rem, 3vw, 2rem) 0; border-top: 1px solid rgba(249,248,244,.22); color: var(--paper); text-decoration: none; }
-  .reach a:last-child { border-bottom: 1px solid rgba(249,248,244,.22); }
-  .reach i { width: 1.6rem; height: 1.6rem; margin-top: .7rem; }
-  .reach .k { display: block; margin-bottom: .2rem; font-size: .9rem; opacity: .65; }
-  .reach .v { display: block; font-size: clamp(1.5rem, 5.4vw, 3.8rem); font-weight: 700; letter-spacing: -.025em; line-height: 1.1; overflow-wrap: anywhere; transition: color .3s; }
-  .reach a:hover .v, .reach a:focus-visible .v { color: var(--lime); }
-  .mail { display: inline-block; margin-top: 2.2rem; font-size: clamp(1.4rem, 5.2vw, 3.8rem); font-weight: 700; letter-spacing: -.025em; line-height: 1.1; color: var(--lime); overflow-wrap: anywhere; text-decoration-thickness: .08em; text-underline-offset: .18em; }
-  .mail:hover { color: var(--paper); }
+/* work */
+.work h2{font-size:clamp(2.3rem,5.4vw,4.8rem)}
+.work .intro{margin-top:1.5rem;max-width:22em}
+.work figure{margin:clamp(2.5rem,6vw,4rem) 0 0}
+.ph{position:relative;aspect-ratio:var(--r);background:var(--c)}
+.ph::after{content:"";position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);background:var(--a)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph:has(img)::after{display:none}
+figcaption{margin-top:1rem}
+figcaption h3{font-size:clamp(1.4rem,2.2vw,1.9rem);margin-bottom:.6rem}
+dl{display:grid;grid-template-columns:auto 1fr;gap:.15rem 1.2rem;margin:0;font-size:.9rem}
+dt{opacity:.75}dd{margin:0}
+.tbc{font-style:italic;opacity:.72}
+figcaption p{margin:.8rem 0 0;font-size:.9rem}
 
-  .words { display: flex; flex-wrap: wrap; gap: .5rem; margin: 4rem 0 2.5rem; padding: 0; list-style: none; font-size: .85rem; }
-  .words li { padding: .3rem .8rem; color: var(--ink); }
-  .words li:nth-child(4n+1) { background: var(--pink); } .words li:nth-child(4n+2) { background: var(--paper); } .words li:nth-child(4n+3) { background: var(--cyan); } .words li:nth-child(4n) { background: var(--lime); }
-  .bg { margin-bottom: 2rem; padding-top: 1.5rem; border-top: 1px solid rgba(249,248,244,.22); font-size: .9rem; opacity: .7; }
-  .bg p { max-width: 42em; margin-bottom: .8rem; } .bg ul { margin: 0; padding: 0; list-style: none; } .bg li { display: inline; } .bg li + li::before { content: " · "; }
-  footer { font-size: .9rem; opacity: .6; }
+/* approach */
+.beyond h2{font-size:clamp(2.6rem,8.5vw,7.6rem);max-width:8em}
+.beyond .lead{margin-top:clamp(2rem,5vw,4rem)}
 
-  .rv { opacity: 0; transform: translateY(24px); transition: opacity .8s, transform .8s cubic-bezier(.2,.7,.2,1); } .rv.in { opacity: 1; transform: none; }
-  @media (prefers-reduced-motion: reduce) { .rv { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
-  @media (max-width: 700px) { .cols { grid-template-columns: 1fr; } .stage { grid-template-columns: 1fr; } .box { width: 80%; } .box.cl { margin-left: auto; } .range { grid-template-columns: 1fr; } }
+/* about */
+.about h2{font-size:clamp(2.4rem,6vw,5.4rem)}
+.about .bio{margin-top:2rem}
+.about .bio p:first-child{font:500 clamp(1.3rem,2.1vw,1.7rem)/1.4 var(--font)}
+.bg{margin-top:2.5rem;padding-top:1.4rem;border-top:1px solid var(--ink);font-size:.95rem}
+.bg dl{grid-template-columns:1fr;gap:.5rem;font-size:inherit}
+
+/* contact */
+.contact h2{font-size:clamp(2.6rem,8vw,7.4rem);max-width:8em}
+.contact .mail{display:inline-block;margin-top:2rem;font:700 clamp(1.5rem,5.4vw,4.4rem)/1.08 var(--font);letter-spacing:-.025em;overflow-wrap:anywhere;text-decoration-thickness:.06em}
+.contact .mail:hover{color:var(--teal)}
+.wa{display:block;margin-top:1.2rem}
+footer{margin-top:clamp(4rem,10vw,8rem);padding-top:1.2rem;border-top:1px solid rgba(20,58,74,.35);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;font-size:.9rem}
+
+@media(min-width:901px){
+ .hero h1{grid-column:1/9}
+ .wall{grid-column:9/13;grid-row:1/3;align-self:end;aspect-ratio:4/5}
+ .hero-foot{grid-column:1/8}
+ .void{grid-column:1/6;grid-row:2/4;margin-top:clamp(2rem,6vw,5rem);align-self:start}
+ .concept .txt{grid-column:7/13;grid-row:2;margin-top:clamp(2rem,6vw,5rem)}
+ .concept .end{grid-column:4/13;grid-row:3;align-self:end;z-index:1;margin-top:0}
+ .svc li{margin-left:calc(var(--i)*7vw)}
+ .svc .fee{margin-left:21vw}
+ .work h2{grid-column:1/8}.work .intro{grid-column:9/13;align-self:end;margin:0}
+ .p1{grid-column:1/9}.p2{grid-column:10/13;margin-top:8rem!important}
+ .p3{grid-column:2/6}.p4{grid-column:7/13}.p5{grid-column:4/13}
+ .beyond h2{grid-column:3/13;text-align:right;margin-left:auto}
+ .beyond .a{grid-column:1/6}.beyond .b{grid-column:7/12;margin-top:6rem}
+ .about h2{grid-column:1/7}.about .bio,.about .bg{grid-column:7/13}.about .bio{margin-top:clamp(3rem,9vw,8rem)}
+}
+@media(prefers-reduced-motion:reduce){.hero h1{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<header class="hero dark">
-  <div class="wrap">
-    <div class="top"><span>Sacha Moens</span><a href="mailto:moenssacha@gmail.com">Contact me <i></i></a></div>
-    <div class="mid">
-      <h1>I help artists and galleries sell more of the work they believe in.</h1>
-      <p class="sub">Working in the negative space.</p>
-      <ul class="who"><li>Artists</li><li>Galleries</li><li>Art fairs</li></ul>
-      <div class="aud rv">
-        <p><b style="color:var(--pink)">For artists</b> preparing a solo show, presentation, or body of work that needs the right atmosphere to land.</p>
-        <p><b style="color:var(--lime)">For galleries</b> shaping an exhibition or fair booth where the room’s energy and visual rhythm need to match the artfulness of the program.</p>
-        <p><b style="color:var(--cyan)">For art fairs</b> curating booths, flow, and spatial atmosphere so the whole room holds attention.</p>
-      </div>
-      <div class="bar"></div>
+<header class="hero aqua">
+  <nav aria-label="Main">
+    <a href="#top" id="top">Sacha Moens</a>
+    <ul><li><a href="#approach">Approach</a></li><li><a href="#services">Services</a></li><li><a href="#work">Selected work</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+  </nav>
+  <div class="g">
+    <h1>I help artists and galleries bring their work into focus.</h1>
+    <div class="wall" aria-hidden="true"><b class="w1"></b><b class="w2"></b><b class="w4"></b><b class="w3"></b><b class="w5"></b></div>
+    <div class="hero-foot">
+      <p class="role">Independent Curator &amp; Art Advisor</p>
+      <p>Through curatorial thinking, artistic advisory and thoughtful presentation, I help develop stronger narratives, meaningful exhibitions and more compelling ways of experiencing art.</p>
+      <div class="cta"><a class="btn" href="#work">See selected work</a><a href="#contact">Get in touch</a></div>
     </div>
   </div>
 </header>
 
-<section class="lime"><div class="wrap">
-  <h2 class="rv statement">Reading the <em>unseen room</em>, where artfulness meets <em>real worth</em>.</h2>
-  <p class="rv" style="margin-top:clamp(2rem,5vw,3.5rem);font-size:clamp(1.2rem,2.2vw,1.7rem);line-height:1.4">Years spent inside shows, fairs, and studios—across styles, spaces, and eyes. That range sharpens one thing: walking into a space and sensing immediately what holds the room, what pulls energy away, and how the atmosphere around a work lets people feel its value from the first second.</p>
-</div></section>
-
-<section class="paper negspace"><div class="wrap">
-  <h2 class="rv">What is negative space?</h2>
-  <div class="cols rv">
-    <p>Negative space is the unseen field around the work—the vibe in a room, the quiet pressure in the air, the tension between things that are unsaid or out of balance.</p>
-    <p>When you walk into a room, you feel it before you even analyze it. You sense what’s off, what’s pulling at the atmosphere, and where energy is leaking instead of holding.</p>
-    <p class="after">When that space is off, even extraordinary work has to fight the air around it. When it’s right, the room settles the moment you step in, the work lands cleanly, and its worth is felt without needing to be explained.</p>
-    <p class="end">What sits between the work, the room, and the person standing there is part of the work too—that’s where the unseen shifts, and where value happens.</p>
+<main id="main">
+<section class="sand concept" id="approach" aria-labelledby="h-neg"><div class="g">
+  <h2 id="h-neg">Working in the negative space.</h2>
+  <div class="void" aria-hidden="true"></div>
+  <div class="txt lead">
+    <p>Every artwork exists in relation to its surroundings. The space it occupies, the works beside it, the atmosphere of a room and the expectations of the viewer all shape how it is experienced.</p>
+    <p>I work with these relationships. Looking beyond the artwork itself to understand how context, presentation and perception influence its meaning and value.</p>
   </div>
+  <p class="end">It’s often what happens around the work that determines how it is seen.</p>
 </div></section>
 
-<section class="dark"><div class="wrap">
-  <h2 class="rv">What I do</h2>
-  <p class="lede rv">Bring me in when a show, exhibition, or booth is coming together. I read the room, sense what’s off in the unseen space around the work, and advise on how to shift the atmosphere—without stepping on how you run your practice or gallery.</p>
-  <div class="row rv"><i style="background:var(--pink)"></i><div><h3>Refine the presentation</h3><p>Pricing, curation, and visual identity, so everything signals the same level of quality.</p></div></div>
-  <div class="row rv"><i style="background:var(--lime)"></i><div><h3>Make the work legible to buyers</h3><p>Showing how a collector sees the work, so the right people recognize its value.</p></div></div>
-  <div class="row rv"><i style="background:var(--cyan)"></i><div><h3>Build durability into the practice</h3><p>Not a single good month, but a practice that holds and keeps growing.</p></div></div>
+<section class="svc" id="services" aria-labelledby="h-svc"><div class="g">
+  <h2 id="h-svc">Areas of work</h2>
+  <ol>
+    <li style="--i:0"><span>01</span><div><h3>Curatorial Development</h3><p>Developing exhibition concepts, connecting artistic practices and shaping narratives that bring a body of work into focus.</p></div></li>
+    <li style="--i:1"><span>02</span><div><h3>Artistic Advisory</h3><p>Working with artists and galleries as an independent sparring partner. Challenging perspectives, refining ideas and exploring new directions.</p></div></li>
+    <li style="--i:2"><span>03</span><div><h3>Exhibition &amp; Spatial Presentation</h3><p>Translating artistic concepts into spatial experiences. Considering composition, rhythm, atmosphere and the relationship between artworks and their surroundings.</p></div></li>
+    <li style="--i:3"><span>04</span><div><h3>Positioning &amp; Presentation Strategy</h3><p>Helping artists and galleries communicate the character and value of their work, and present it meaningfully to audiences and collectors.</p></div></li>
+  </ol>
+  <p class="fee">Fees are tied to the results created, usually a retainer plus a share of the sales generated.</p>
 </div></section>
 
-<section class="pink"><div class="wrap">
-  <h2 class="rv">How I work</h2>
-  <p class="eye rv">My eye is what sets me apart.</p>
-  <p class="lede rv" style="margin-top:0">I step into the space before and during a show or booth—reading the vibe, the visual tension, and the flow—so the work settles into the room and its worth is felt the second someone walks in.</p>
-  <p class="rv">For artists, galleries and art fairs that are ready to grow. Fees are tied to the results created, usually a retainer plus a share of the sales generated.</p>
-  <p class="quote rv">When you earn more, so do I.</p>
+<section class="sea work" id="work" aria-labelledby="h-work"><div class="g">
+  <h2 id="h-work">Selected work</h2>
+  <p class="intro">Solo exhibitions, gallery presentations, art fair stands and private viewings.</p>
+  <!-- TODO: overwrite the files in /images with real photos (same filenames), then fill in the “To be added” fields. -->
+  <figure class="p1"><div class="ph" style="--c:#F0E2C8;--a:#1E7C84;--r:16/10;--x:58%;--y:24%;--w:13%;--h:30%"><img src="images/art-antwerp.jpg" width="1600" height="1000" loading="lazy" alt="Installation view of the Art Antwerp stand"></div>
+    <figcaption><h3>Art Antwerp</h3><dl><dt>Type</dt><dd>Exhibition stand design</dd><dt>Location</dt><dd>Antwerp</dd><dt>Year</dt><dd class="tbc">To be added</dd><dt>Gallery</dt><dd class="tbc">To be added</dd></dl><p class="tbc">Curatorial note to follow.</p></figcaption></figure>
+  <figure class="p2"><div class="ph" style="--c:#FF9C85;--a:#143A4A;--r:3/4;--x:22%;--y:56%;--w:34%;--h:16%"><img src="images/sothebys-private-viewings.jpg" width="1200" height="1600" loading="lazy" alt="Installation view of a private viewing for Sotheby’s"></div>
+    <figcaption><h3>Private viewings for Sotheby’s</h3><dl><dt>Type</dt><dd>Private viewings</dd><dt>Location</dt><dd class="tbc">To be added</dd><dt>Year</dt><dd class="tbc">To be added</dd></dl><p class="tbc">Curatorial note to follow.</p></figcaption></figure>
+  <figure class="p3"><div class="ph" style="--c:#C9EDE1;--a:#1E7C84;--r:4/5;--x:30%;--y:18%;--w:40%;--h:26%"><img src="images/brussels-exhibition.jpg" width="1200" height="1500" loading="lazy" alt="Installation view of a gallery exhibition in Brussels"></div>
+    <figcaption><h3>Gallery exhibition, Brussels</h3><dl><dt>Type</dt><dd>Exhibition development</dd><dt>Location</dt><dd>Brussels</dd><dt>Year</dt><dd class="tbc">To be added</dd><dt>Gallery</dt><dd class="tbc">To be added</dd></dl><p class="tbc">Curatorial note to follow.</p></figcaption></figure>
+  <figure class="p4"><div class="ph" style="--c:#FAF6EC;--a:#F26F5A;--r:5/4;--x:14%;--y:30%;--w:20%;--h:34%"><img src="images/amsterdam-exhibition.jpg" width="1600" height="1280" loading="lazy" alt="Installation view of a gallery exhibition in Amsterdam"></div>
+    <figcaption><h3>Gallery exhibition, Amsterdam</h3><dl><dt>Type</dt><dd>Exhibition development</dd><dt>Location</dt><dd>Amsterdam</dd><dt>Year</dt><dd class="tbc">To be added</dd><dt>Gallery</dt><dd class="tbc">To be added</dd></dl><p class="tbc">Curatorial note to follow.</p></figcaption></figure>
+  <figure class="p5"><div class="ph" style="--c:#1E7C84;--a:#FAF6EC;--r:21/9;--x:68%;--y:50%;--w:9%;--h:30%"><img src="images/solo-exhibitions.jpg" width="1920" height="823" loading="lazy" alt="Installation view of a solo exhibition"></div>
+    <figcaption><h3>Solo exhibitions</h3><dl><dt>Type</dt><dd>Curated solo exhibitions, including sold-out shows</dd><dt>Artist</dt><dd class="tbc">To be added</dd><dt>Year</dt><dd class="tbc">To be added</dd></dl><p class="tbc">Curatorial note to follow.</p></figcaption></figure>
 </div></section>
 
-<section class="cyan gap"><div class="wrap">
-  <h2 class="rv">How much of what people see is intentional, and how much is simply there?</h2>
-  <div class="stage rv">
-    <div><div class="box calm" role="img" aria-label="A single black square with one pink circle"></div><span class="tag">Intentional</span></div>
-    <div><div class="box cl" role="img" aria-label="A cluster of unrelated colored shapes">
-      <b style="left:2%;top:46%;width:46%;height:8%;background:var(--paper)"></b>
-      <b style="left:56%;top:6%;width:14%;height:44%;background:var(--ink)"></b>
-      <b style="left:10%;top:12%;width:26%;height:26%;border-radius:50%;background:var(--lime)"></b>
-      <b style="left:40%;top:60%;width:54%;height:10%;background:var(--pink)"></b>
-      <b style="left:6%;top:70%;width:28%;height:22%;background:var(--paper)"></b>
-      <b style="left:78%;top:20%;width:18%;height:18%;background:var(--pink)"></b>
-      <b style="left:44%;top:78%;width:30%;height:14%;background:var(--ink)"></b>
-    </div><span class="tag">Simply there</span></div>
+<section class="coral beyond" aria-labelledby="h-bey"><div class="g">
+  <h2 id="h-bey">Beyond the artwork itself.</h2>
+  <p class="a lead">My approach draws on experience across contemporary art, exhibition-making, science and spatial thinking. I’m interested in how ideas take shape, how artworks relate to their surroundings and how presentation influences perception.</p>
+  <p class="b lead">Rather than following a fixed formula, I look for what makes each artist, body of work or exhibition distinct. The aim is to bring clarity to the underlying idea and create the conditions for it to resonate.</p>
+</div></section>
+
+<section id="about" aria-labelledby="h-about"><div class="g">
+  <h2 id="h-about">An independent perspective.</h2>
+  <div class="bio">
+    <p>Sacha Moens is an independent curator and artistic advisor working with artists and galleries to develop ideas, sharpen artistic narratives and create meaningful exhibition experiences.</p>
+    <p>His work spans solo exhibitions, gallery presentations, art fairs and private viewings, including projects in Brussels and Amsterdam, presentations at Art Antwerp and private viewings for Sotheby’s.</p>
+    <p>With a background spanning art, science and events, including studies in Advanced Transdisciplinary Studies at VUB and involvement with the Art &amp; Science Group at CLEA, his approach draws on different disciplines and perspectives. He is particularly interested in the relationship between artistic intention, spatial context and perception.</p>
   </div>
-  <p class="rv">Great work doesn’t always find its buyers. Often the gap isn’t quality. It’s how the work is presented, positioned, and put in front of the right people. That’s the gap I close.</p>
+  <div class="bg"><dl>
+    <dd>Advanced Transdisciplinary Studies, Vrije Universiteit Brussel (VUB)</dd>
+    <dd>Art &amp; Science Group, Centre Leo Apostel (CLEA)</dd>
+    <dd>Master’s in Sports &amp; Event Management</dd>
+    <dd>Electives in Business Innovation, Marketing Communication, Entrepreneurship, Architecture &amp; Spatial Design</dd>
+  </dl></div>
 </div></section>
 
-<section class="dark"><div class="wrap">
-  <h2 class="rv">Let’s talk</h2>
-  <p class="rv" style="margin-top:1.6rem">Interested in learning more, or curious what this could look like for your work? Get in touch.</p>
-  <div class="reach rv">
-    <a href="https://wa.me/32471681279"><i style="background:var(--pink)"></i><span><span class="k">WhatsApp</span><span class="v">+32 471 68 12 79</span></span></a>
-    <a href="mailto:moenssacha@gmail.com"><i style="background:var(--lime)"></i><span><span class="k">Email</span><span class="v">moenssacha@gmail.com</span></span></a>
+<section class="foam contact" id="contact" aria-labelledby="h-con"><div class="g">
+  <h2 id="h-con">Have a project in mind?</h2>
+  <div>
+    <p style="margin-top:2rem;font-size:1.2rem">For exhibition proposals, advisory enquiries and collaborations, get in touch.</p>
+    <a class="mail" href="mailto:moenssacha@gmail.com">moenssacha@gmail.com</a>
+    <a class="wa" href="https://wa.me/32471681279">Or on WhatsApp: +32 471 68 12 79</a>
   </div>
-  <ul class="words" aria-hidden="true"><li>negative space</li><li>value</li><li>story</li><li>collectors</li><li>silence</li><li>pricing</li><li>threshold</li><li>positioning</li><li>taste</li><li>paradox</li><li>curation</li><li>desire</li><li>worth</li><li>wonder</li><li>trust</li><li>range</li></ul>
-  <div class="bg">
-    <p>Training across art, science, business, and events.</p>
-    <ul><li>Advanced transdisciplinary studies at VUB</li><li>Artscience Advisor, CLEA</li><li>Master’s in Sports &amp; Event Management</li><li>Electives in Business Innovation, Marketing Communication, Entrepreneurship, Architecture &amp; Spatial Design</li></ul>
-  </div>
-  <footer>“I am large, I contain multitudes.” Walt Whitman</footer>
+  <footer><span>© Sacha Moens</span><span>“I am large, I contain multitudes.” Walt Whitman</span></footer>
 </div></section>
-
-<script>
-(function () {
-  var els = document.querySelectorAll('.rv');
-  if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
-  var io = new IntersectionObserver(function (a) { a.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }); }, { threshold: .15 });
-  els.forEach(function (e) { io.observe(e); });
-})();
-</script>
+</main>
 </body>
 </html>
